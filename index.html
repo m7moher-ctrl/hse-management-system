@@ -1,3 +1,2789 @@
+
+محادثة مع Gemini
+عندى صفحة محتاج اضافه github هى موجوده فى التنزلات
+
+في الصورة يظهر ملف صفحة ويب باسم HSE_Management_System_Admin (عادةً بامتداد .html) وأيقونة متصفح Google Chrome موجود في مجلد التنزيلات (Downloads).
+
+لرفع الصفحة على GitHub (وإذا أردت نشرها كرابط مباشر عبر GitHub Pages)، اتبع الخطوات التالية:
+
+1. تجهيز اسم الملف (مهم جدًا)
+إذا كنت تريد أن يفتح الرابط مباشرةً عند الدخول على مستودعك في GitHub Pages، يُفضّل أن يكون اسم الصفحة الرئيسية index.html (وإذا كانت صفحة فرعية أو لوحة تحكم، يمكنك إبقاؤها باسمها الحالي مثل HSE_Management_System_Admin.html).
+
+تأكد من عدم وجود مسافات في اسم الملف (الاسم الظاهر في الصورة HSE_Management_System_Admin.html مناسب ولا يحتوي على مسافات).
+
+2. إنشاء مستودع جديد (Repository) على GitHub
+ادخل إلى حسابك على GitHub.
+
+اضغط على علامة + في الأعلى ثم اختر New repository.
+
+اكتب اسمًا للمستودع (مثلاً: hse-management-system).
+
+اجعله Public إذا كنت تريد تفعيل GitHub Pages مجانًا، ثم اضغط Create repository.
+
+3. رفع الملف من مجلد التنزيلات
+في صفحة المستودع الجديد، اضغط على رابط uploading an existing file.
+
+افتح مجلد التنزيلات (Downloads) واسحب ملف HSE_Management_System_Admin (أو index.html) وأفلته داخل صندوق الرفع في المتصفح (أو اضغط choose your files واختره).
+
+اكتب وصفًا مختصرًا في خانة Commit changes (مثلاً: Add HSE Management System Admin page) ثم اضغط Commit changes.
+
+4. تشغيل الصفحة كرابط ويب عبر GitHub Pages (اختياري)
+إذا أردت أن تعمل الصفحة كأداة/موقع يمكن فتحه بالمتصفح وليس مجرد كود محفوظ:
+
+من داخل المستودع، اذهب إلى تبويب Settings.
+
+من القائمة الجانبية اختر Pages.
+
+تحت قسم Branch، اختر الفرع الرئيسي (غالبًا main) واجعل المجلد / (root)، ثم اضغط Save.
+
+انتظر دقيقة أو دقيقتين وسيظهر لك رابط الموقع المباشر؛ إذا سميت الملف index.html سيفتح تلقائيًا على الرابط الرئيسي، وإذا تركته باسمه الحالي ستصل إليه بإضافة اسم الملف في نهاية الرابط:
+[https://اسم-المستخدم.github.io/اسم-المستودع/HSE_Management_System_Admin.html](https://اسم-المستخدم.github.io/اسم-المستودع/HSE_Management_System_Admin.html)
+
+ملاحظة مهمة: إذا كانت الصفحة تعتمد على ملفات خارجية أخرى (مثل ملفات CSS أو JavaScript أو صور أو قاعدة بيانات)، فلن تعمل بالشكل الكامل إذا رفعت ملف .html وحده بدون ملحقاته أو إذا كانت تعتمد على سيرفر خلفي (مثل PHP/Node/Database). إذا أردت، أخبرني بما تحتويه الصفحة أو إذا كنت تريد رفعها عبر Git أو واجهة الويب لأساعدك خطوة بخطوة.
+
+فين ارفع الملف؟
+
+في الصورة التي أرسلتها، مكان رفع الملف موجود تحت قسم Quick setup في سطر:
+
+Get started by creating a new file or uploading an existing file.
+
+اضغط مباشرة على الرابط الأزرق المكتوب عليه uploading an existing file.
+
+خطوات الإكمال بعد الضغط عليه:
+ستفتح لك شاشة سحب وإفلات الملفات (Drag files here to add them to your repository) أو زر choose your files.
+
+افتح مجلد التنزيلات (Downloads) واختر ملف HSE_Management_System_Admin (الذي ظهر في صورتك الأولى).   
+image_b357e6.png
+
+انتظر حتى يكتمل رفع الملف وتظهر علامة الصح بجانبه.
+
+انزل للأسفل واكتب رسالة مختصرة في خانة Commit changes (مثل: Add HSE_Management_System_Admin), ثم اضغط على الزر الأخضر Commit changes.
+
+التحقق من نجاح الخطوة: بعد الضغط على Commit changes، ستنتقل تلقائيًا إلى صفحة المستودع hse-management-system وستجد اسم الملف ظاهرًا ضمن قائمة ملفات المستودع.
+
+كده تمام ؟
+
+الرفع تم بنجاح، ولكن يوجد ملاحظة مهمة جدًا في اسم الملف في الصورة:   
+image_b3c00a.png
++ 1
+
+الملف ظاهر الآن باسم:
+HSE_Management_System_Admin.html.html (مكرر فيه .html مرتين).   
+image_b3c00a.png
+
+كيف تصلح اسم الملف بسهولة داخل GitHub؟
+اضغط على اسم الملف HSE_Management_System_Admin.html.html في القائمة.   
+image_b3c00a.png
+
+في أعلى يمين الكود، اضغط على أيقونة القلم (Edit / Rename) أو Rename file.
+
+غيّر الاسم إلى:
+HSE_Management_System_Admin.html
+(أو index.html إذا أردت أن يكون الصفحة الرئيسية للموقع مباشرةً).
+
+اضغط Commit changes لحفظ التعديل.
+
+الخطوة التالية: تشغيل الصفحة كرابط ويب مباشر (GitHub Pages)
+إذا أردت فتح الصفحة كرابط ويب في المتصفح:
+
+ادخل إلى تبويب Settings في أعلى صفحة المستودع.   
+image_b3c00a.png
+
+من القائمة اليسرى اختر Pages.
+
+تحت Branch، اختر main و / (root)، ثم اضغط Save.
+
+بعد دقيقة أو دقيقتين، ستفتح الصفحة على الرابط:
+
+إذا سميتها index.html:
+[https://m7moher-ctrl.github.io/hse-management-system/](https://m7moher-ctrl.github.io/hse-management-system/)   
+image_b3b4c6.png
++ 1
+
+إذا تركتها باسم HSE_Management_System_Admin.html:
+[https://m7moher-ctrl.github.io/hse-management-system/HSE_Management_System_Admin.html](https://m7moher-ctrl.github.io/hse-management-system/HSE_Management_System_Admin.html)   
+image_b3b4c6.png
++ 1
+
+هل تريد تفعيل GitHub Pages الآن أم تحتاج مساعدة في شيء آخر؟
+
+هنا ؟
+
+أنت في شاشة تعديل الكود (Edit) وليست شاشة تعديل اسم الملف، وزر Commit changes... في الأعلى ما زال معطّلًا لأنه لم يتم تغيير الكود بعد.   
+image_b3c448.png
+
+1
+إلغاء وضع التعديل
+العودة لعرض الملف
+اضغط على زر Cancel changes الموجود في الأعلى بجانب زر الحفظ الأخضر.
+Verification: تختفي خانة كتابة الكود ويظهر لك الكود في وضع القراءة فقط مع شريط أدوات في أعلى يمين الملف.
+
+2
+إعادة تسمية الملف
+إزالة .html المكرر
+في أعلى يمين صندوق الكود، اضغط على أيقونة القلم (Edit file) أو القائمة المنسدلة بجانبها واختر Rename file (أو اضغط مباشرة على خانة اسم الملف في الأعلى إذا كانت قابلة للتعديل وعدّلها إلى HSE_Management_System_Admin.html أو index.html).
+Verification: يظهر اسم الملف منتهيًا بـ .html مرة واحدة فقط (مثل HSE_Management_System_Admin.html).
+
+3
+حفظ التغيير
+Commit
+انزل للأسفل واضغط على الزر الأخضر Commit changes لتأكيد تغيير الاسم.
+Verification: تعود إلى صفحة الملف ويظهر الاسم الجديد الصحيح في مسار المستودع أعلى الصفحة.
+
+بعد إتمام هذه الخطوات، يمكنك التوجه إلى Settings ثم Pages لتفعيل رابط الويب المباشر لصفحة لوحة مؤشرات الأداء والسلامة (HSE KPI) الظاهرة في الكود.   
+image_b3c448.png
+
+كده ؟
+
+ممتاز، اسم الملف الآن مضبوط وهو index.html، وزر Commit changes... أصبح مفعّلًا باللون الأخضر وجاهزًا للحفظ.   
+image_b3c7e5.png
++ 1
+
+1
+الضغط على Commit changes
+حفظ اسم الملف الجديد
+اضغط على الزر الأخضر Commit changes... في أعلى يمين الصفحة، ثم أكّد الحفظ في النافذة المنبثقة بالضغط على Commit changes.
+Verification: تختفي نافذة الحفظ ويعود عرض الصفحة إلى وضع القراءة مع ظهور اسم index.html في مسار المستودع أعلى الصفحة.
+
+2
+فتح إعدادات GitHub Pages
+إعداد النشر
+اضغط على تبويب Settings من القائمة العلوية للمستودع، ثم اختر Pages من القائمة الجانبية اليسرى.
+Verification: تظهر صفحة GitHub Pages وبها قسم Branch.
+
+3
+اختيار الفرع وحفظ الإعدادات
+تفعيل الرابط المباشر
+تحت Branch، اختر main و / (root) ثم اضغط Save.
+Verification: تظهر رسالة تفيد بأن نشر GitHub Pages قيد التجهيز، وبعد دقيقة أو دقيقتين يظهر رابط الموقع المباشر: [https://m7moher-ctrl.github.io/hse-management-system/](https://m7moher-ctrl.github.io/hse-management-system/).
+
+بما أن الملف سمّي index.html، سيفتح مباشرةً على الرابط الرئيسي للمستودع بمجرد انتهاء النشر. إذا ظهرت أي رسالة خطأ أثناء الحفظ أو النشر، أرسل لقطة شاشة وسنحلها فورًا.   
+image_b3c7e5.png
+
+كده تمام ؟
+
+أيوه، كده تمام جدًا! الملف أصبح باسم index.html داخل المستودع العام hse-management-system وتم حفظ التسمية بنجاح.   
+image_b3c89e.png
+
+الخطوة الأخيرة الآن لتشغيل الصفحة كرابط مباشر في المتصفح هي تفعيل GitHub Pages:
+
+اضغط على تبويب Settings من القائمة العلوية للمستودع.
+
+من القائمة الجانبية اليسرى، اختر Pages.
+
+تحت قسم Branch، اختر الفرع main والمجلد / (root)، ثم اضغط Save.
+
+انتظر دقيقة أو دقيقتين، وسيعمل الموقع على الرابط:
+[https://m7moher-ctrl.github.io/hse-management-system/](https://m7moher-ctrl.github.io/hse-management-system/)   
+image_b3b4c6.png
++ 1
+
+بعد تفعيلها، هل تحب نجرب فتح الرابط أو نضيف ملف README.md يوضح محتوى الصفحة؟
+
+في الصورة الحالية، مستودع hse-management-system ما زال يعرض ملف index.html فقط بدون تفعيل GitHub Pages بعد، ولا يظهر رابط الموقع المباشر تحت قسم About.   
+image_b3b4c6.png
++ 2
+
+لتفعيل الرابط المباشر وتشغيل الصفحة في المتصفح:
+
+1
+فتح تبويب Settings
+الدخول إلى إعدادات المستودع
+اضغط على تبويب Settings الموجود في الشريط العلوي للمستودع (أقصى اليمين بجانب Insights).
+Verification: تتغير الصفحة إلى إعدادات المستودع hse-management-system وتظهر قائمة خيارات على الجانب الأيمن.
+
+2
+اختيار Pages من القائمة الجانبية
+إعدادات الاستضافة المجانية
+من القائمة الجانبية، اضغط على Pages.
+Verification: يظهر قسم Build and deployment وبداخله اختيار Branch.
+
+3
+تحديد الفرع وحفظ الإعدادات
+النشر من الفرع الرئيسي
+تحت Branch، اختر main و / (root)، ثم اضغط Save.
+Verification: تظهر رسالة تفيد ببدء عملية البناء/النشر، وبعد دقيقة أو دقيقتين يظهر رابط الموقع المباشر [https://m7moher-ctrl.github.io/hse-management-system/](https://m7moher-ctrl.github.io/hse-management-system/).
+
+إذا ظهرت لك أي شاشة داخل Pages ولم تجد خيار Branch أو ظهرت رسالة خطأ أثناء النشر، أرسل لقطة شاشة لتلك الصفحة وسنكمل معًا.
+
+في هذه الصورة تظهر إعدادات GitHub Pages وحالتها الحالية معطّلة (currently disabled)، مع تحديد main و / (root) وجاهزية زر Save لتفعيلها.   
+image_b42944.png
+
+1
+الضغط على زر Save
+بدء استضافة الصفحة
+اضغط على زر Save الموجود بجانب / (root).
+Verification: تتحدث الصفحة وتظهر رسالة تفيد بأن نشر الموقع عبر GitHub Pages قيد التنفيذ أو تم جدولة بنائه.
+
+2
+تحديث الصفحة بعد دقيقة أو دقيقتين
+انتظار اكتمال البناء
+انتظر حوالي دقيقة إلى دقيقتين ثم أعد تحميل صفحة Settings > Pages (أو راجع تبويب Actions في أعلى المستودع).
+Verification: يظهر صندوق أو رابط منشور بالصيغة [https://m7moher-ctrl.github.io/hse-management-system/](https://m7moher-ctrl.github.io/hse-management-system/) مع زر Visit site.
+
+3
+فتح الرابط ومعاينة الصفحة
+التحقق من عمل الكود
+افتح الرابط المباشر في المتصفح للتأكد من ظهور لوحة مؤشرات الأداء والسلامة (HSE KPI) وتنسيقاتها بشكل سليم.
+Verification: تفتح صفحة index.html في المتصفح وتظهر عناصر لوحة المؤشرات دون صفحة خطأ 404.
+
+إذا استغرق النشر وقتًا أطول أو ظهرت رسالة خطأ في البناء داخل Pages أو Actions، أرسل لقطة شاشة للخطأ وسنتابع حلها.
+
+تم فتح الصفحة محتاج اضافة التعديلات السابقه الى طلبتها منك عليها
+
+ممتاز جدًا أن الصفحة فتحت بنجاح. في هذه المحادثة لم يتم إرسال تعديلات سابقة على هذا الكود تحديدًا، ولأن ملف index.html أصبح الآن داخل المستودع hse-management-system، يمكنك إرسال الكود الكامل أو لصقه هنا (أو إخباري بالتعديلات المطلوبة تحديدًا) لأقوم بتجهيز النسخة المعدّلة لك.   
+image_b3c89e.png
+
+كيف ننفّذ التعديلات بسرعة ودقة؟
+أرسل الكود الموجود حاليًا في index.html (أو انسخه من GitHub عبر الضغط على الملف ثم أيقونة النسخ Copy raw file والصقه هنا)، مع ذكر التعديلات المطلوبة نقطة بنقطة (مثلاً: تعديل أرقام أو عناوين في لوحة مؤشرات الأداء والسلامة HSE KPI، إضافة أقسام، أو تغيير ألوان/جداول).   
+image_b3c7e5.png
+
+إذا كانت التعديلات في محادثة أو ملف سابق خارج هذه الجلسة، الصق نص التعديلات هنا وسأدمجها مباشرة في الكود.
+
+خطوات تحديث الملف على GitHub بعد استلام النسخة المعدّلة:
+افتح ملف index.html داخل مستودع hse-management-system على GitHub.   
+image_b3c89e.png
+
+اضغط على أيقونة القلم (Edit this file) في أعلى يمين الكود.
+
+استبدل الكود القديم بالكود الجديد الكامل، ثم اضغط Commit changes... ثم Commit changes.
+
+انتظر دقيقة أو دقيقتين وأعد تحميل رابط GitHub Pages ([https://m7moher-ctrl.github.io/hse-management-system/](https://m7moher-ctrl.github.io/hse-management-system/)) لمشاهدة التحديث.   
+image_b3b4c6.png
++ 2
+
+أرسل لي الكود أو اكتب التعديلات التي تريد إضافتها الآن لنبدأ مباشرة.
+
+محتاج اتحكم فى جميع الرسم البيانى من حيث شكل الرسم البيانى والالون والاراقم وكل شى احترافى
+
+بما أن الصفحة تستخدم مكتبة Chart.js (الظاهرة في كود index.html)، يمكنك التحكم الكامل في نوع الرسم البياني، الألوان، التدرجات، الخطوط، والأرقام عبر كائن الإعدادات options و datasets داخل الكود.   
+image_b3c7e5.png
+
+1. التحكم في نوع الرسم البياني والشكل العام
+تغيير نوع الرسم: غيّر قيمة type في إعدادات Chart.js حسب ما يناسب البيانات (مثل 'bar' للأعمدة، 'line' للخطوط، 'doughnut' أو 'pie' للنسب، 'radar' للمقارنات متعددة المحاور).
+
+تحسين مظهر الخطوط والأعمدة:
+
+في الرسوم الخطية (line): استخدم tension: 0.4 لجعل الخط انسيابيًا بدل الزوايا الحادة، و fill: true لتظليل المساحة أسفل الخط.
+
+في الرسوم العمودية (bar): استخدم borderRadius: 8 لتدوير حواف الأعمدة و borderSkipped: false ليظهر التدوير من جميع الجهات.
+
+2. التحكم في الألوان والتدرجات اللونية
+ألوان صلبة أو متعددة لكل عمود/شريحة: مرّر مصفوفة ألوان إلى backgroundColor و borderColor داخل datasets.
+
+تدرج لوني احترافي (Gradient): أنشئ تدرجًا عبر ctx.createLinearGradient(0, 0, 0, 300) ومرّره كقيمة لـ backgroundColor ليبدو الرسم أكثر فخامة وتناسقًا مع هوية لوحة المؤشرات.
+
+لون التلميحة عند المرور بالماوس: اضبط tooltip: { backgroundColor: '#0f172a', titleColor: '#fff', bodyColor: '#e2e8f0' } داخل plugins.
+
+3. التحكم في الأرقام، الفواصل، والوحدات
+تنسيق الأرقام بالفواصل العشرية/الآلاف: استخدم Number(value).toLocaleString('ar-SA') أو 'en-US' حسب رغبتك في عرض الأرقام.
+
+إضافة وحدات أو نسب مئوية تلقائيًا:
+
+على المحور الرأسي (scales.y.ticks.callback): أضف وحدة أو علامة % أو hr أو SAR بجانب الرقم.
+
+داخل نافذة التلميحة (plugins.tooltip.callbacks.label): خصّص النص الذي يظهر عند الوقوف على أي نقطة أو عمود.
+
+إظهار الأرقام مباشرة فوق الأعمدة أو النقاط: مكتبة Chart.js الأساسية لا تطبع الأرقام فوق الأعمدة افتراضيًا؛ إما أن تضيف إضافة chartjs-plugin-datalabels عبر رابط CDN، أو ترسم الأرقام مباشرة فوق العناصر عبر afterDatasetsDraw في الكود.
+
+مثال جاهز يجمع الشكل الاحترافي والألوان والأرقام
+يمكنك الاسترشاد بهذا النموذج وتطبيقه على رسومك البيانية داخل index.html:   
+image_b3c7e5.png
+
+JavaScript
+const ctx = document.getElementById('myChart').getContext('2d');
+
+const gradient = ctx.createLinearGradient(0, 0, 0, 300);
+gradient.addColorStop(0, 'rgba(16, 185, 129, 0.45)');
+gradient.addColorStop(1, 'rgba(16, 185, 129, 0.02)');
+
+new Chart(ctx, {
+  type: 'line',
+  data: {
+    labels: ['يناير', 'فبراير', 'مارس', 'أبريل', 'مايو', 'يونيو'],
+    datasets: [{
+      label: 'المؤشر',
+      data: [92, 95, 94, 97, 98, 99],
+      borderColor: '#10b981',
+      backgroundColor: gradient,
+      borderWidth: 3,
+      tension: 0.4,
+      fill: true,
+      pointRadius: 4,
+      pointHoverRadius: 7,
+      pointBackgroundColor: '#ffffff',
+      pointBorderWidth: 2
+    }]
+  },
+  options: {
+    responsive: true,
+    maintainAspectRatio: false,
+    interaction: {
+      mode: 'index',
+      intersect: false
+    },
+    plugins: {
+      legend: {
+        display: true,
+        labels: {
+          font: { family: 'Cairo, sans-serif', size: 13 },
+          usePointStyle: true
+        }
+      },
+      tooltip: {
+        backgroundColor: '#0f172a',
+        titleFont: { family: 'Cairo, sans-serif', size: 13 },
+        bodyFont: { family: 'Cairo, sans-serif', size: 13 },
+        padding: 12,
+        callbacks: {
+          label: function(context) {
+            const val = context.parsed.y ?? 0;
+            return ` ${context.dataset.label}: ${val.toLocaleString('en-US')}%`;
+          }
+        }
+      }
+    },
+    scales: {
+      x: {
+        grid: { display: false },
+        ticks: { font: { family: 'Cairo, sans-serif', size: 12 } }
+      },
+      y: {
+        beginAtZero: true,
+        grid: { color: 'rgba(148, 163, 184, 0.15)' },
+        ticks: {
+          font: { family: 'Cairo, sans-serif', size: 12 },
+          callback: function(value) {
+            return value.toLocaleString('en-US') + '%';
+          }
+        }
+      }
+    }
+  }
+});
+كيف نطبّق ذلك مباشرة على صفحتك؟
+انسخ كود الرسم البياني الموجود حاليًا في index.html (أو الكود الكامل للملف) والصقه هنا.   
+image_b3c7e5.png
+
+حدد لي لكل رسم: النوع المطلوب (أعمدة، خطي، دائري...)، الألوان الرئيسية، وشكل الأرقام (هل تريدها نسبًا مئوية، أرقامًا صحيحة، فواصل آلاف، أو أرقامًا مطبوعة مباشرة فوق الأعمدة؟).
+
+أرسل الكود أو التفاصيل وسأعدّله لك جاهزًا للنسخ والرفع مباشرة على GitHub.   
+image_b3b4c6.png
++ 2
+
+اعطنى كود احترافى للاضافه لجميع التعديلات التى تم ذكرها
+
+إليك كود احترافي متكامل وجاهز للإضافة يجمع كل ما تم ذكره: التحكم الكامل في نوع وشكل الرسم البياني (bar / line / doughnut مع حواف دائرية وانسيابية)، الألوان والتدرجات اللونية، تنسيق الأرقام والفواصل والوحدات، وإظهار الأرقام مباشرة فوق الأعمدة أو النقاط (باستخدام إضافة chartjs-plugin-datalabels مع إمكانية تفعيلها أو إخفاؤها بسهولة).
+
+أولًا: تأكد من وجود مكتبة الأرقام فوق العناصر (chartjs-plugin-datalabels) في <head>
+أضف هذا السطر بعد سطر Chart.js في قسم <head> داخل ملف index.html:   
+image_b3c7e5.png
+
+HTML
+<!-- Chart.js & DataLabels Plugin -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels@2.2.0/dist/chartjs-plugin-datalabels.min.js"></script>
+ثانيًا: الكود الاحترافي الكامل للتحكم الشامل في الرسم البياني
+يمكنك لصق هذا الكود في قسم <script> أو في مكان الرسوم البيانية داخل index.html، وتعديل القيم الموجودة في chartConfig فقط للتحكم في كل شيء دون الحاجة لتعقيدات الكود:   
+image_b3c7e5.png
+
+HTML
+<div class="relative w-full h-[380px]">
+  <canvas id="proAnalyticsChart"></canvas>
+</div>
+
+<script>
+  // تسجيل إضافة عرض الأرقام فوق العناصر إذا كانت متوفرة
+  if (typeof ChartDataLabels !== 'undefined') {
+    Chart.register(ChartDataLabels);
+  }
+
+  /**
+   * لوحة تحكم موحدة لتعديل شكل وألوان وأرقام الرسم البياني بسهولة
+   */
+  const chartConfig = {
+    canvasId: 'proAnalyticsChart',
+    type: 'bar', // اختر: 'bar' | 'line' | 'doughnut' | 'pie'
+    fontFamily: "'Cairo', 'IBM Plex Sans Arabic', sans-serif",
+
+    // تنسيق الأرقام والوحدات والفواصل
+    numberFormat: {
+      locale: 'en-US',      // غيّر إلى 'ar-SA' إذا أردت الأرقام العربية/المحلية
+      prefix: '',           // مثال: 'SAR ' أو '$'
+      suffix: '%',          // مثال: '%' أو ' hr' أو اتركه فارغًا ''
+      decimals: 0,          // عدد المنازل العشرية (0 للأرقام الصحيحة، 1 أو 2 للعشرية)
+      showDataLabels: true  // true لإظهار الأرقام مباشرة فوق الأعمدة/النقاط، false لإخفائها
+    },
+
+    // لوحة الألوان والتدرجات
+    colors: {
+      primaryStart: 'rgba(16, 185, 129, 0.90)', // بداية التدرج الرئيسي
+      primaryEnd:   'rgba(16, 185, 129, 0.25)', // نهاية التدرج الرئيسي
+      primaryBorder:'#059669',                  // لون الحدود الرئيسي
+
+      secondaryStart: 'rgba(59, 130, 246, 0.85)', // بداية التدرج الثانوي (للخط أو السلسلة الثانية)
+      secondaryEnd:   'rgba(59, 130, 246, 0.10)', // نهاية التدرج الثانوي
+      secondaryBorder:'#2563eb',                  // لون الحدود الثانوي
+
+      // ألوان متعددة للاستخدام مع الرسوم الدائرية أو الأعمدة المتعددة عند الحاجة
+      palette: ['#10b981', '#3b82f6', '#f59e0b', '#8b5cf6', '#ef4444', '#06b6d4'],
+
+      gridColor: 'rgba(148, 163, 184, 0.16)',
+      textColor: '#475569',
+      tooltipBg: '#0f172a',
+      tooltipText: '#f8fafc'
+    },
+
+    // إعدادات الشكل والانسيابية
+    appearance: {
+      borderRadius: 10,     // تدوير حواف الأعمدة
+      tension: 0.4,         // انسيابية الخط (0 للخط المستقيم، 0.4 للانسيابي)
+      fillArea: true,       // تعبئة المساحة أسفل الخط في الرسم الخطي
+      pointRadius: 4,       // حجم النقاط في الرسم الخطي
+      pointHoverRadius: 7,  // حجم النقطة عند تمرير المؤشر
+      showLegend: true,     // إظهار وسيلة الإيضاح
+      legendPosition: 'top' // 'top' | 'bottom' | 'left' | 'right'
+    },
+
+    // بيانات الرسم البياني
+    labels: ['يناير', 'فبراير', 'مارس', 'أبريل', 'مايو', 'يونيو'],
+    datasets: [
+      {
+        label: 'نسبة الالتزام بالمؤشرات',
+        data: [91, 94, 93, 96, 98, 99],
+        seriesType: 'bar', // يمكن تحديد نوع مختلف لكل سلسلة عند دمج bar + line
+        usePalette: false, // اجعلها true إذا أردت لونًا مختلفًا لكل عمود/شريحة
+        theme: 'primary'   // 'primary' | 'secondary'
+      },
+      {
+        label: 'المستهدف المطلوب',
+        data: [90, 92, 92, 95, 95, 97],
+        seriesType: 'line',
+        usePalette: false,
+        theme: 'secondary'
+      }
+    ]
+  };
+
+  // دالة موحدة لتنسيق أي رقم حسب إعدادات numberFormat
+  function formatProNumber(rawValue) {
+    const num = Number(rawValue);
+    if (Number.isNaN(num)) return String(rawValue ?? '');
+
+    const formatted = num.toLocaleString(chartConfig.numberFormat.locale, {
+      minimumFractionDigits: chartConfig.numberFormat.decimals,
+      maximumFractionDigits: chartConfig.numberFormat.decimals
+    });
+
+    return `${chartConfig.numberFormat.prefix}${formatted}${chartConfig.numberFormat.suffix}`;
+  }
+
+  // دالة لإنشاء تدرج لوني احترافي داخل الـ Canvas
+  function createVerticalGradient(ctx, startColor, endColor) {
+    const gradient = ctx.createLinearGradient(0, 0, 0, 360);
+    gradient.addColorStop(0, startColor);
+    gradient.addColorStop(1, endColor);
+    return gradient;
+  }
+
+  // بناء الرسم البياني
+  (function renderProChart() {
+    const canvas = document.getElementById(chartConfig.canvasId);
+    if (!canvas || typeof Chart === 'undefined') return;
+
+    const ctx = canvas.getContext('2d');
+    const isCircular = chartConfig.type === 'doughnut' || chartConfig.type === 'pie';
+
+    const builtDatasets = chartConfig.datasets.map((ds) => {
+      const isSecondary = ds.theme === 'secondary';
+      const startCol = isSecondary ? chartConfig.colors.secondaryStart : chartConfig.colors.primaryStart;
+      const endCol   = isSecondary ? chartConfig.colors.secondaryEnd   : chartConfig.colors.primaryEnd;
+      const borderCol= isSecondary ? chartConfig.colors.secondaryBorder: chartConfig.colors.primaryBorder;
+
+      const currentType = ds.seriesType || chartConfig.type;
+      const isLineSeries = currentType === 'line';
+
+      let bg;
+      if (isCircular || ds.usePalette) {
+        bg = chartConfig.colors.palette;
+      } else if (isLineSeries) {
+        bg = chartConfig.appearance.fillArea
+          ? createVerticalGradient(ctx, startCol, endCol)
+          : 'transparent';
+      } else {
+        bg = createVerticalGradient(ctx, startCol, endCol);
+      }
+
+      return {
+        type: ds.seriesType ? ds.seriesType : undefined,
+        label: ds.label,
+        data: ds.data,
+        backgroundColor: bg,
+        borderColor: isCircular ? '#ffffff' : borderCol,
+        borderWidth: isCircular ? 2 : (isLineSeries ? 3 : 1.5),
+        borderRadius: (!isCircular && !isLineSeries) ? chartConfig.appearance.borderRadius : 0,
+        borderSkipped: false,
+        tension: isLineSeries ? chartConfig.appearance.tension : 0,
+        fill: isLineSeries ? chartConfig.appearance.fillArea : undefined,
+        pointRadius: isLineSeries ? chartConfig.appearance.pointRadius : 0,
+        pointHoverRadius: isLineSeries ? chartConfig.appearance.pointHoverRadius : 5,
+        pointBackgroundColor: '#ffffff',
+        pointBorderColor: borderCol,
+        pointBorderWidth: 2
+      };
+    });
+
+    new Chart(ctx, {
+      type: chartConfig.type,
+      data: {
+        labels: chartConfig.labels,
+        datasets: builtDatasets
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        interaction: {
+          mode: isCircular ? 'nearest' : 'index',
+          intersect: false
+        },
+        layout: {
+          padding: {
+            top: chartConfig.numberFormat.showDataLabels ? 24 : 10,
+            right: 10,
+            left: 10,
+            bottom: 4
+          }
+        },
+        plugins: {
+          legend: {
+            display: chartConfig.appearance.showLegend,
+            position: chartConfig.appearance.legendPosition,
+            labels: {
+              font: {
+                family: chartConfig.fontFamily,
+                size: 13,
+                weight: '600'
+              },
+              color: chartConfig.colors.textColor,
+              usePointStyle: true,
+              padding: 16
+            }
+          },
+          tooltip: {
+            enabled: true,
+            backgroundColor: chartConfig.colors.tooltipBg,
+            titleColor: chartConfig.colors.tooltipText,
+            bodyColor: chartConfig.colors.tooltipText,
+            titleFont: {
+              family: chartConfig.fontFamily,
+              size: 13,
+              weight: '700'
+            },
+            bodyFont: {
+              family: chartConfig.fontFamily,
+              size: 13,
+              weight: '500'
+            },
+            padding: 12,
+            cornerRadius: 10,
+            displayColors: true,
+            callbacks: {
+              label: function(context) {
+                const val = isCircular
+                  ? context.parsed
+                  : (context.parsed.y ?? context.parsed);
+                return ` ${context.dataset.label}: ${formatProNumber(val)}`;
+              }
+            }
+          },
+          datalabels: {
+            display: chartConfig.numberFormat.showDataLabels,
+            color: isCircular ? '#ffffff' : chartConfig.colors.textColor,
+            anchor: isCircular ? 'center' : 'end',
+            align: isCircular ? 'center' : 'top',
+            offset: isCircular ? 0 : 4,
+            font: {
+              family: chartConfig.fontFamily,
+              size: 11,
+              weight: '700'
+            },
+            formatter: function(value) {
+              return formatProNumber(value);
+            }
+          }
+        },
+        scales: isCircular ? {} : {
+          x: {
+            grid: {
+              display: false
+            },
+            border: {
+              display: false
+            },
+            ticks: {
+              font: {
+                family: chartConfig.fontFamily,
+                size: 12,
+                weight: '600'
+              },
+              color: chartConfig.colors.textColor
+            }
+          },
+          y: {
+            beginAtZero: true,
+            border: {
+              display: false,
+              dash: [4, 4]
+            },
+            grid: {
+              color: chartConfig.colors.gridColor
+            },
+            ticks: {
+              font: {
+                family: chartConfig.fontFamily,
+                size: 12
+              },
+              color: chartConfig.colors.textColor,
+              callback: function(value) {
+                return formatProNumber(value);
+              }
+            }
+          }
+        }
+      }
+    });
+  })();
+</script>
+كيف تخصصه بسرعة حسب احتياجك؟
+لتغيير نوع الرسم بالكامل: غيّر type: 'bar' إلى 'line' أو 'doughnut' أو 'pie'.
+
+لدمج أعمدة + خط مستهدف في رسم واحد: اترك type: 'bar'، واجعل السلسلة الأولى seriesType: 'bar' والثانية seriesType: 'line' (كما في المثال أعلاه).
+
+لتغيير شكل الأرقام أو إخفائها فوق الأعمدة: عدّل prefix، suffix، decimals، أو اجعل showDataLabels: false.
+
+لتغيير الألوان: عدّل أكواد HEX / RGBA داخل colors.
+
+إذا أرسلت لي أسماء الرسوم البيانية أو البيانات الفعلية الموجودة في صفحتك، يمكنني ضبط قيم labels وdatasets والوحدات لتطابق لوحتك مباشرة.
+
+كيف اضافه واين اضافه ؟
+
+تتم الإضافة مباشرة داخل ملف index.html الموجود في مستودع hse-management-system على GitHub (الذي قمنا برفعه وتسميته index.html في الخطوات السابقة).
+
+أين تضيف الكود داخل ملف index.html؟
+يُقسم الكود إلى مكانين واضحين داخل الملف:
+
+داخل وسم <head> (قبل </head>): نضع رابط مكتبة الأرقام فوق العناصر (chartjs-plugin-datalabels) مباشرة بعد مكتبة Chart.js.
+
+داخل وسم <body> (في مكان الرسم البياني أو قبل </body>): نضع حاوية الرسم (<canvas id="proAnalyticsChart">) وكود الإعدادات (<script>...</script>).
+
+خطوات الإضافة خطوة بخطوة على GitHub
+1
+الدخول إلى وضع التعديل في GitHub
+فتح ملف index.html
+افتح مستودع hse-management-system، اضغط على ملف index.html، ثم اضغط على أيقونة القلم (Edit this file) في أعلى يمين الكود.
+Verification: يظهر الكود في محرر التعديل وتصبح أزرار التنسيق مثل Edit و Preview و Commit changes... ظاهرة في الأعلى.
+
+2
+تحديث قسم head
+إضافة مكتبة DataLabels
+ابحث في أعلى الملف عن سطر تحميل Chart.js (نحو السطر 17 كما ظهر في لقطة الشاشة السابقة)، وأضف سطر chartjs-plugin-datalabels أسفله مباشرة:
+
+HTML
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels@2.2.0/dist/chartjs-plugin-datalabels.min.js"></script>
+Verification: وجود السطرين متتابعين داخل <head> دون حذف أي أكواد خطوط أو تنسيقات أخرى.
+
+3
+إضافة كود الرسم البياني في body
+إدراج الرسم والسكربت
+انزل إلى المكان الذي تريد ظهور الرسم البياني فيه داخل <body> (أو قبل </body> مباشرة إذا كنت ستنقل الـ <canvas> لاحقًا إلى مكانه المحدد في الصفحة)، والصق كود <div ...><canvas id="proAnalyticsChart"></canvas></div> متبوعًا بكود <script>...</script> الذي أعطيتك إياه.
+Verification: عدم وجود أخطاء أقواس أو إغلاق وسوم (</script> و </div> مكتملة).
+
+4
+حفظ التغييرات ومعاينة GitHub Pages
+نشر التحديث
+اضغط على الزر الأخضر Commit changes... ثم Commit changes، وانتظر دقيقة إلى دقيقتين ثم أعد تحميل رابط GitHub Pages ([https://m7moher-ctrl.github.io/hse-management-system/](https://m7moher-ctrl.github.io/hse-management-system/)).
+Verification: ظهور الرسم البياني الجديد بالألوان والأرقام المنسقة عند فتح الرابط المباشر في المتصفح.
+
+نصيحة مهمة قبل الحفظ
+إذا كان في ملف index.html رسم بياني قديم بنفس الـ id أو يسبب تكرارًا، يُفضّل استبداله أو تغيير canvasId: 'proAnalyticsChart' إلى اسم فريد حتى لا يتعارض مع أي عنصر آخر في الصفحة.
+
+إذا أردت، أرسل لي الأجزاء المحيطة بمكان الرسم البياني في index.html (أو الصق الكود) وسأحدد لك بالضبط أين تضع كل سطر بدقة.
+
+ممكن تضيفة لى هرسلك الصفه الان
+
+بالتأكيد، أرسل كود الصفحة (index.html) الآن وسأقوم بدمج الكود الاحترافي للتحكم الكامل في الرسوم البيانية (الشكل، الألوان والتدرجات، تنسيق الأرقام، وإظهار القيم فوق العناصر) داخلها مباشرة وأعطيك النسخة الكاملة الجاهزة للنسخ واللصق في GitHub.   
+image_b3c7e5.png
++ 4
+
+ملاحظة سريعة قبل الإرسال:
+إذا كان حجم الكود كبيرًا جدًا بحيث لا يقبل الإرسال في رسالة واحدة، يمكنك إرساله على جزأين أو ثلاثة (مثلاً: من البداية حتى نهاية <head>، ثم الجزء الأول من <body>، ثم بقية <body>) وسأجمعها لك بدقة دون أي نقص.
+
+إذا كان لديك أي تفضيل محدد في ألوان أو نوع أو وحدات الرسوم البيانية داخل الصفحة، اكتبها مع الكود وسأضبطها لك فورًا.
+
+أنا بانتظار إرسال الكود الآن.
+
+https://m7moher-ctrl.github.io/hse-management-system/
+
+تم فتح الرابط بنجاح ([https://m7moher-ctrl.github.io/hse-management-system/](https://m7moher-ctrl.github.io/hse-management-system/))، ولكن نظرًا لأنني لا أستطيع قراءة أو تعديل محتوى الرابط الخارجي مباشرة بدون لصق الكود هنا، فأنت بحاجة إلى إرسال الكود نفسه لأتمكن من دمج التعديلات الاحترافية للرسوم البيانية بداخله.   
+image_b3b4c6.png
++ 1
+
+كيف ترسل الكود بسرعة من GitHub؟
+ادخل إلى مستودع hse-management-system على GitHub واضغط على ملف index.html.   
+image_b3c7e5.png
++ 1
+
+اضغط على أيقونة النسخ (Copy raw file) الموجودة في أعلى يمين صندوق الكود.
+
+الصق الكود هنا (وإذا كان طويلًا جدًا قسّمه إلى جزأين أو ثلاثة في رسائل متتالية).
+
+ماذا سأفعل بعد استلام الكود؟
+سأضيف مكتبة chartjs-plugin-datalabels داخل <head>.   
+image_b3c7e5.png
+
+سأدمج نظام التحكم الكامل في الرسوم البيانية (الأشكال، التدرجات اللونية، تنسيق الأرقام والوحدات، وإظهار القيم مباشرة فوق العناصر) دون إتلاف باقي عناصر لوحة مؤشرات الأداء والسلامة (HSE KPI).   
+image_b3c7e5.png
+
+سأسلّمك النسخة الكاملة الجاهزة لتلصقها في ملف index.html على GitHub وتنشرها مباشرة.   
+image_b3b4c6.png
++ 2
+
+الصق الكود الآن لنبدأ التعديل فورًا.
+
+ضعه لى انت من فضلك
+
+أحب أن أساعدك بكل سرور، ولكن لا أمتلك صلاحية الوصول المباشر إلى مستودعك على GitHub أو تعديل ملف index.html بداخله تلقائيًا، كما أن الرابط المنشور يعرض الصفحة الناتجة فقط ولا يضم الكود المصدري القابل للتعديل هنا.   
+image_b3c7e5.png
++ 1
+
+حتى أنفّذ لك الدمج بالكامل وأعطيك النسخة الجاهزة للنسخ واللصق مباشرة، اتبع هذه الخطوات السريعة:
+
+افتح ملف index.html داخل مستودع hse-management-system على GitHub.   
+image_b3c7e5.png
++ 1
+
+اضغط على زر Copy raw file من أعلى يمين الكود.
+
+الصق الكود هنا في رسالة (وإذا كان طويلًا جدًا، أرسله على جزأين أو ثلاثة في رسائل متتالية).
+
+بمجرد وصول الكود، سأدمج لك التحكم الكامل في الرسوم البيانية (الشكل، الألوان والتدرجات، تنسيق الأرقام والوحدات، وعرض القيم فوق العناصر) داخل نفس الملف مع الحفاظ على لوحة مؤشرات الأداء والسلامة (HSE KPI)، ثم أعيده لك جاهزًا للرفع. أرسل الكود الآن لنبدأ.   
+image_b3c7e5.png
+
+<!DOCTYPE html>
+
+<html lang="ar" dir="rtl">
+
+<head>
+
+<meta charset="UTF-8" />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+<title>لوحة مؤشرات الأداء والسلامة (HSE KPI) — مشروع محطة قطار مكة المكرمة (SBG)</title>
+
+
+
+<!-- Google Fonts: Arabic Executive Typography -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+
+
+<!-- Tailwind CSS -->
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+
+
+<!-- Chart.js -->
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+
+
+
+<script>
+
+tailwind.config = {
+
+theme: {
+
+extend: {
+
+fontFamily: {
+
+sans: ['Cairo', 'IBM Plex Sans Arabic', 'Tahoma', 'sans-serif'],
+
+},
+
+colors: {
+
+sbgNavy: '#0f2942',
+
+sbgSlate: '#1e3a5f',
+
+sbgEmerald: '#0d7a5f',
+
+sbgAmber: '#c47f17',
+
+}
+
+}
+
+}
+
+};
+
+</script>
+
+
+
+<style>
+
+/* Base RTL & Tabular Numbers Styling */
+
+body {
+
+font-family: 'Cairo', 'IBM Plex Sans Arabic', Tahoma, sans-serif;
+
+background-color: #f4f7fa;
+
+color: #0f172a;
+
+font-variant-numeric: tabular-nums;
+
+}
+
+
+
+.tabular-nums {
+
+font-variant-numeric: tabular-nums;
+
+}
+
+
+
+/* Subtle Card Elevation & Hover Transitions */
+
+.exec-card {
+
+background: #ffffff;
+
+border: 1px solid #e2e8f0;
+
+border-radius: 1rem;
+
+box-shadow: 0 2px 10px -2px rgba(15, 41, 66, 0.05), 0 1px 3px 0 rgba(15, 41, 66, 0.03);
+
+transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+
+}
+
+
+
+.exec-card:hover {
+
+border-color: #cbd5e1;
+
+box-shadow: 0 8px 20px -4px rgba(15, 41, 66, 0.08);
+
+}
+
+
+
+/* Active Tab & Filter Pill Styling */
+
+.nav-tab.active {
+
+background-color: #0f2942;
+
+color: #ffffff;
+
+box-shadow: 0 4px 12px rgba(15, 41, 66, 0.18);
+
+}
+
+
+
+.period-pill.active {
+
+background-color: #0d7a5f;
+
+color: #ffffff;
+
+border-color: #0d7a5f;
+
+}
+
+
+
+/* Custom Scrollbar for Wide Tables on Mobile */
+
+.table-scroll::-webkit-scrollbar {
+
+height: 6px;
+
+}
+
+.table-scroll::-webkit-scrollbar-track {
+
+background: #f1f5f9;
+
+border-radius: 9999px;
+
+}
+
+.table-scroll::-webkit-scrollbar-thumb {
+
+background: #cbd5e1;
+
+border-radius: 9999px;
+
+}
+
+
+
+/* Print Styles for Executive Office Display / Reporting */
+
+@media print {
+
+body {
+
+background: #ffffff !important;
+
+color: #000000 !important;
+
+font-size: 11pt;
+
+}
+
+.no-print {
+
+display: none !important;
+
+}
+
+.print-break-inside-avoid {
+
+break-inside: avoid;
+
+page-break-inside: avoid;
+
+}
+
+.exec-card {
+
+box-shadow: none !important;
+
+border: 1px solid #cbd5e1 !important;
+
+}
+
+header {
+
+background: #0f2942 !important;
+
+-webkit-print-color-adjust: exact;
+
+print-color-adjust: exact;
+
+}
+
+.badge-print {
+
+-webkit-print-color-adjust: exact;
+
+print-color-adjust: exact;
+
+}
+
+}
+
+
+
+/* HSE organizational chart */
+
+.org-chart { direction:ltr; }
+
+.org-node { background:#e7f5f5; border:1px solid #8fc8ca; border-radius:14px; padding:12px 14px; text-align:center; box-shadow:0 4px 0 rgba(15,41,66,.16); min-width:150px; }
+
+.org-node.manager { background:#f0dcf7; border-color:#c99bd8; min-width:220px; }
+
+.org-node.officer { background:#fce7f3; border-color:#e7a8c7; }
+
+.org-node.sub { background:#fff4cf; border-color:#e4d28c; }
+
+.org-name { color:#bd4055; font-weight:800; font-size:14px; line-height:1.35; }
+
+.org-node.manager .org-name { color:#273c9b; font-size:17px; }
+
+.org-role { color:#172033; font-size:12px; font-weight:700; margin-top:4px; }
+
+.org-top { display:flex; justify-content:center; margin-bottom:22px; position:relative; }
+
+.org-top:after { content:''; position:absolute; top:100%; height:22px; border-left:2px solid #c084a5; }
+
+.org-branches { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; position:relative; padding-top:18px; }
+
+.org-branches:before { content:''; position:absolute; top:0; left:16.66%; right:16.66%; border-top:2px solid #c084a5; }
+
+.org-branch { display:flex; flex-direction:column; align-items:center; gap:12px; min-width:0; position:relative; }
+
+.org-branch:before { content:''; position:absolute; top:-18px; height:18px; border-left:2px solid #c084a5; }
+
+.org-children { width:100%; display:flex; flex-direction:column; align-items:center; gap:10px; padding-top:12px; border-top:2px solid #d8a8be; }
+
+.org-children .org-node { width:min(100%,210px); }
+
+.org-grandchildren { display:flex; flex-direction:column; align-items:center; gap:9px; width:100%; padding-top:10px; border-top:1px dashed #d8a8be; }
+
+@media(max-width:760px){ .org-branches{grid-template-columns:1fr;gap:22px;padding-top:0}.org-branches:before,.org-branch:before,.org-top:after{display:none}.org-branch{border-top:2px solid #d8a8be;padding-top:14px}.org-node{width:min(100%,280px)} }
+
+@media print { .org-node{box-shadow:none;break-inside:avoid}.org-branches{gap:8px}.org-name{font-size:11px}.org-role{font-size:10px}.org-node{padding:8px 6px;min-width:0} }
+
+
+
+.detail-click{cursor:pointer;position:relative;transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease}
+
+.detail-click:hover{transform:translateY(-2px);border-color:#0d7a5f!important;box-shadow:0 8px 22px rgba(15,41,66,.12)}
+
+.detail-click:focus{outline:3px solid rgba(13,122,95,.35);outline-offset:2px}
+
+.detail-hint{font-size:10px;color:#0d7a5f;font-weight:800;margin-top:8px}
+
+#detailModal{z-index:1000}
+
+@media print{#detailModal{display:none!important}.detail-hint{display:none!important}}
+
+</style>
+
+</head>
+
+<body class="min-h-screen flex flex-col selection:bg-emerald-100 selection:text-emerald-900">
+
+<div class="sticky top-0 z-40 bg-[#0f2942] text-white shadow-lg no-print"><div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3"><div class="font-extrabold text-sm">HSE MANAGEMENT SYSTEM <span class="text-emerald-300 text-xs">| ADMIN ENABLED</span></div><div class="flex gap-2"><button id="langToggle" class="px-3 py-2 rounded-lg bg-white/10 text-xs font-bold">العربية / English</button><button id="adminOpen" class="px-4 py-2 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-xs font-extrabold">⚙ لوحة التحكم / Admin</button></div></div></div>
+
+
+
+
+
+<!-- Top Executive Header -->
+
+<header class="bg-gradient-to-l from-[#0b1f33] via-[#0f2942] to-[#163859] text-white border-b border-slate-700/60">
+
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+
+<div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-5">
+
+<!-- Project & Organization Identity -->
+
+<div class="space-y-2">
+
+<div class="inline-flex flex-wrap items-center gap-2 text-xs font-semibold bg-white/10 border border-white/15 px-3 py-1 rounded-full text-emerald-200">
+
+<span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+
+<span>مجموعة بن لادن السعودية (SBG)</span>
+
+<span class="text-white/40">•</span>
+
+<span>قطار الحرمين السريع</span>
+
+</div>
+
+<h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-white">
+
+مشروع محطة قطار مكة المكرمة
+
+</h1>
+
+<p class="text-sm sm:text-base text-slate-300 max-w-3xl">
+
+لوحة مؤشرات الأداء والسلامة والصحة المهنية والبيئة (HSE &amp; Project KPI) — متابعة الفترة من يناير إلى نوفمبر 2026 والمراحل المستهدفة حتى 30 أبريل 2027
+
+</p>
+
+</div>
+
+
+
+<!-- Executive Status & Print Action -->
+
+<div class="flex flex-wrap items-center gap-3 no-print">
+
+<div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-xl px-4 py-2.5 text-right">
+
+<div class="text-[11px] text-slate-300">حالة الاعتماد والرقابة</div>
+
+<div class="text-sm font-bold text-emerald-300 flex items-center gap-1.5">
+
+<span>متابعة تنفيذية نشطة</span>
+
+<span>✓</span>
+
+</div>
+
+</div>
+
+<button
+
+type="button"
+
+onclick="window.print()"
+
+class="inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-500 active:bg-emerald-700 text-white font-bold text-sm px-4 py-3 rounded-xl shadow-lg shadow-emerald-950/30 transition cursor-pointer"
+
+>
+
+<svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+
+<path stroke-linecap="round" stroke-linejoin="round" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z" />
+
+</svg>
+
+<span>طباعة / تصدير التقرير</span>
+
+</button>
+
+</div>
+
+</div>
+
+
+
+<!-- Interactive Navigation Tabs & Period Selector Bar -->
+
+<div class="mt-6 pt-5 border-t border-white/10 flex flex-col md:flex-row md:items-center md:justify-between gap-4 no-print">
+
+<!-- View Switcher Tabs -->
+
+<div class="flex flex-wrap items-center gap-2 bg-white/10 p-1.5 rounded-2xl border border-white/10" role="tablist" aria-label="أقسام لوحة التحكم">
+
+<button
+
+type="button"
+
+data-tab="overview"
+
+class="nav-tab active px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition cursor-pointer"
+
+>
+
+نظرة عامة شاملة
+
+</button>
+
+<button
+
+type="button"
+
+data-tab="kpis"
+
+class="nav-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-bold text-slate-200 hover:text-white transition cursor-pointer"
+
+>
+
+مؤشرات السلامة والـ KPIs
+
+</button>
+
+<button
+
+type="button"
+
+data-tab="campaigns"
+
+class="nav-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-bold text-slate-200 hover:text-white transition cursor-pointer"
+
+>
+
+الحملات والتدريب والامتثال
+
+</button>
+
+</div>
+
+
+
+<!-- Reporting Period Filter Pills -->
+
+<div class="flex flex-wrap items-center gap-2">
+
+<span class="text-xs text-slate-300 font-semibold ml-1">نطاق المتابعة:</span>
+
+<button
+
+type="button"
+
+data-period="jan_oct"
+
+class="period-pill active text-xs font-bold px-3 py-1.5 rounded-lg border border-white/20 bg-white/5 text-white hover:bg-white/15 transition cursor-pointer"
+
+>
+
+تراكمي يناير – أكتوبر 2026
+
+</button>
+
+<button
+
+type="button"
+
+data-period="nov_campaign"
+
+class="period-pill text-xs font-bold px-3 py-1.5 rounded-lg border border-white/20 bg-white/5 text-white hover:bg-white/15 transition cursor-pointer"
+
+>
+
+إبراز حملات نوفمبر 2026
+
+</button>
+
+<button
+
+type="button"
+
+data-period="milestone_2027"
+
+class="period-pill text-xs font-bold px-3 py-1.5 rounded-lg border border-white/20 bg-white/5 text-white hover:bg-white/15 transition cursor-pointer"
+
+>
+
+مرحلة الإنجاز حتى 30 أبريل 2027
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</header>
+
+
+
+<!-- Main Dashboard Container -->
+
+<main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-7 space-y-7">
+
+
+
+<!-- Active Context Banner (Updates dynamically with Period Selector) -->
+
+<div id="contextBanner" class="exec-card p-4 sm:px-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 border-r-4 border-r-emerald-600 print-break-inside-avoid">
+
+<div class="flex items-start sm:items-center gap-3">
+
+<div class="w-9 h-9 rounded-xl bg-emerald-50 text-emerald-700 flex items-center justify-center shrink-0 font-extrabold text-sm">
+
+HSE
+
+</div>
+
+<div>
+
+<div id="contextTitle" class="text-sm font-extrabold text-slate-900">
+
+الإطار المرجعي النشط: التقرير البيئي والصحي والمهني الشهري (MER) والتراكمي (يناير – أكتوبر 2026)
+
+</div>
+
+<div id="contextSubtitle" class="text-xs text-slate-600 mt-0.5">
+
+إجمالي ساعات العمل الآمنة المسجلة: 3,253,540 ساعة، مع استمرارية 454 يوماً دون إصابات مضيعة للوقت (LTI-Free) وتقدم إنجاز المشروع إلى 98.8%.
+
+</div>
+
+</div>
+
+</div>
+
+<span id="contextBadge" class="inline-flex items-center self-start sm:self-center text-xs font-bold px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 badge-print shrink-0">
+
+مؤشرات معتمدة • 2026
+
+</span>
+
+</div>
+
+
+
+<!-- SECTION 1: TOP KPI CARDS (Always Visible Across Views) -->
+
+<section aria-label="المؤشرات الرئيسية" class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-5 print-break-inside-avoid">
+
+
+
+<!-- KPI 1: Safe Man-Hours -->
+
+<article class="exec-card p-5 relative overflow-hidden">
+
+<div class="flex items-center justify-between mb-3">
+
+<span class="text-xs font-bold uppercase tracking-wider text-slate-500">ساعات العمل الآمنة</span>
+
+<span class="w-9 h-9 rounded-xl bg-blue-50 text-blue-700 flex items-center justify-center">
+
+<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+
+<path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+
+</svg>
+
+</span>
+
+</div>
+
+<div class="text-2xl sm:text-3xl font-extrabold text-[#0f2942] tabular-nums">
+
+3,253,540
+
+</div>
+
+<div class="text-xs font-bold text-slate-700 mt-1">ساعة عمل آمنة</div>
+
+<div class="mt-3 pt-3 border-t border-slate-100 flex items-center justify-between text-xs text-slate-500">
+
+<span>تراكمي يناير – أكتوبر 2026</span>
+
+<span class="text-emerald-700 font-bold bg-emerald-50 px-2 py-0.5 rounded-md badge-print">أداء آمن</span>
+
+</div>
+
+</article>
+
+
+
+<!-- KPI 2: LTI-Free Days -->
+
+<article class="exec-card p-5 relative overflow-hidden">
+
+<div class="flex items-center justify-between mb-3">
+
+<span class="text-xs font-bold uppercase tracking-wider text-slate-500">أيام بدون إصابات مضيعة للوقت</span>
+
+<span class="w-9 h-9 rounded-xl bg-emerald-50 text-emerald-700 flex items-center justify-center">
+
+<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+
+<path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+
+</svg>
+
+</span>
+
+</div>
+
+<div class="text-2xl sm:text-3xl font-extrabold text-emerald-700 tabular-nums">
+
+454
+
+</div>
+
+<div class="text-xs font-bold text-slate-700 mt-1">يوم دون إصابات (LTI-Free Days)</div>
+
+<div class="mt-3 pt-3 border-t border-slate-100 flex items-center justify-between text-xs text-slate-500">
+
+<span>استمرارية السلامة الميدانية</span>
+
+<span class="text-emerald-700 font-bold bg-emerald-50 px-2 py-0.5 rounded-md badge-print">0 إصابة LTI</span>
+
+</div>
+
+</article>
+
+
+
+<!-- KPI 3: Project Completion -->
+
+<article class="exec-card p-5 relative overflow-hidden">
+
+<div class="flex items-center justify-between mb-3">
+
+<span class="text-xs font-bold uppercase tracking-wider text-slate-500">نسبة إنجاز المشروع</span>
+
+<span class="w-9 h-9 rounded-xl bg-amber-50 text-amber-700 flex items-center justify-center">
+
+<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+
+<path stroke-linecap="round" stroke-linejoin="round" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" />
+
+</svg>
+
+</span>
+
+</div>
+
+<div class="text-2xl sm:text-3xl font-extrabold text-[#0f2942] tabular-nums">
+
+98.8%
+
+</div>
+
+<div class="w-full bg-slate-100 h-2 rounded-full mt-2 overflow-hidden">
+
+<div class="bg-[#0f2942] h-full rounded-full" style="width: 98.8%;"></div>
+
+</div>
+
+<div class="mt-3 pt-2.5 border-t border-slate-100 flex items-center justify-between text-xs text-slate-500">
+
+<span>الموعد المستهدف: 30 أبريل 2027</span>
+
+<span class="text-amber-800 font-bold bg-amber-50 px-2 py-0.5 rounded-md badge-print">1.2% متبقي</span>
+
+</div>
+
+</article>
+
+
+
+<!-- KPI 4: Seasonal Influenza Vaccination Coverage -->
+
+<article class="exec-card p-5 relative overflow-hidden">
+
+<div class="flex items-center justify-between mb-3">
+
+<span class="text-xs font-bold uppercase tracking-wider text-slate-500">حملة التطعيم ضد الإنفلونزا</span>
+
+<span class="w-9 h-9 rounded-xl bg-teal-50 text-teal-700 flex items-center justify-center">
+
+<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+
+<path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+
+</svg>
+
+</span>
+
+</div>
+
+<div class="text-2xl sm:text-3xl font-extrabold text-teal-700 tabular-nums">
+
+100%
+
+</div>
+
+<div class="text-xs font-bold text-slate-700 mt-1">105 من 105 موظف • عيادة المشروع</div>
+
+<div class="mt-3 pt-3 border-t border-slate-100 flex items-center justify-between text-xs text-slate-500">
+
+<span>بتاريخ 11 نوفمبر 2026</span>
+
+<span class="text-teal-800 font-bold bg-teal-50 px-2 py-0.5 rounded-md badge-print">تغطية كاملة</span>
+
+</div>
+
+</article>
+
+
+
+</section>
+
+
+
+<!-- Detailed manpower visualizations -->
+
+<section id="manpower-visuals" class="grid grid-cols-1 lg:grid-cols-2 gap-6 print-break-inside-avoid">
+
+<article class="exec-card p-5 sm:p-6 detail-click" tabindex="0" role="button" data-detail-title="توزيع أفراد السلامة حسب الورديات" data-detail-desc="إجمالي فريق السلامة 14 فرداً موزعين على الورديات وفق البيانات المسجلة في لوحة المتابعة.">
+
+<h2 class="text-base font-extrabold text-[#0f2942] mb-1">التوزيع البياني حسب الورديات</h2><p class="text-xs text-slate-500 mb-4">اضغط على الرسم لعرض التفاصيل</p>
+
+<div class="relative h-64"><canvas id="manpowerShiftChart"></canvas></div><div class="detail-hint">اضغط لعرض التفاصيل والتحليل</div>
+
+</article>
+
+<article class="exec-card p-5 sm:p-6 detail-click" tabindex="0" role="button" data-detail-title="توزيع أفراد السلامة حسب مواقع العمل" data-detail-desc="توزيع القوة العاملة المسجل: HSE Office عدد 2، LSCP عدد 8، Station عدد 4.">
+
+<h2 class="text-base font-extrabold text-[#0f2942] mb-1">التوزيع البياني حسب مواقع العمل</h2><p class="text-xs text-slate-500 mb-4">اضغط على الرسم لعرض التفاصيل</p>
+
+<div class="relative h-64"><canvas id="manpowerLocationChart"></canvas></div><div class="detail-hint">اضغط لعرض التفاصيل والتحليل</div>
+
+</article>
+
+</section>
+
+
+
+<!-- SECTION 2: HSE MANPOWER -->
+
+<section aria-label="القوى العاملة بقسم السلامة" class="exec-card p-5 sm:p-6 print-break-inside-avoid">
+
+<div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 mb-5">
+
+<div>
+
+<h2 class="text-base sm:text-lg font-extrabold text-[#0f2942]">القوى العاملة بقسم السلامة (HSE Manpower)</h2>
+
+<p class="text-xs text-slate-500 mt-1">توزيع أفراد السلامة حسب الورديات ومواقع العمل وفق الهيكل التنظيمي المرفق</p>
+
+</div>
+
+<span class="inline-flex items-center rounded-full bg-emerald-50 text-emerald-800 px-3 py-1.5 text-xs font-bold">إجمالي القوة العاملة: 14 فرداً</span>
+
+</div>
+
+
+
+<div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4 mb-5">
+
+<article class="rounded-xl border border-slate-200 bg-slate-50 p-4">
+
+<div class="text-xs font-bold text-slate-500">إجمالي أفراد السلامة</div>
+
+<div class="text-3xl font-extrabold text-[#0f2942] mt-1 tabular-nums">14</div>
+
+<div class="text-xs text-slate-500 mt-1">جميع المواقع والورديات</div>
+
+</article>
+
+<article class="rounded-xl border border-slate-200 p-4">
+
+<div class="text-xs font-bold text-slate-500">الوردية الصباحية</div>
+
+<div class="text-3xl font-extrabold text-blue-700 mt-1 tabular-nums">10</div>
+
+<div class="text-xs text-slate-500 mt-1">من إجمالي الفريق</div>
+
+</article>
+
+<article class="rounded-xl border border-slate-200 p-4">
+
+<div class="text-xs font-bold text-slate-500">الوردية المسائية</div>
+
+<div class="text-3xl font-extrabold text-amber-700 mt-1 tabular-nums">2</div>
+
+<div class="text-xs text-slate-500 mt-1">من إجمالي الفريق</div>
+
+</article>
+
+<article class="rounded-xl border border-slate-200 p-4">
+
+<div class="text-xs font-bold text-slate-500">الوردية الليلية</div>
+
+<div class="text-3xl font-extrabold text-violet-700 mt-1 tabular-nums">2</div>
+
+<div class="text-xs text-slate-500 mt-1">من إجمالي الفريق</div>
+
+</article>
+
+</div>
+
+
+
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-5">
+
+<div class="overflow-hidden rounded-xl border border-slate-200">
+
+<div class="bg-[#0f2942] text-white px-4 py-3 text-sm font-bold">التوزيع حسب موقع العمل</div>
+
+<table class="w-full text-sm text-right">
+
+<thead class="bg-slate-50 text-slate-600"><tr><th class="px-4 py-3">الموقع</th><th class="px-4 py-3 text-center">العدد</th><th class="px-4 py-3">النسبة</th></tr></thead>
+
+<tbody class="divide-y divide-slate-100">
+
+<tr><td class="px-4 py-3 font-semibold">HSE Office</td><td class="px-4 py-3 text-center font-bold tabular-nums">2</td><td class="px-4 py-3"><div class="h-2 rounded-full bg-slate-100"><div class="h-2 rounded-full bg-blue-600" style="width:14.29%"></div></div></td></tr>
+
+<tr><td class="px-4 py-3 font-semibold">LSCP</td><td class="px-4 py-3 text-center font-bold tabular-nums">8</td><td class="px-4 py-3"><div class="h-2 rounded-full bg-slate-100"><div class="h-2 rounded-full bg-emerald-600" style="width:57.14%"></div></div></td></tr>
+
+<tr><td class="px-4 py-3 font-semibold">Station</td><td class="px-4 py-3 text-center font-bold tabular-nums">4</td><td class="px-4 py-3"><div class="h-2 rounded-full bg-slate-100"><div class="h-2 rounded-full bg-amber-500" style="width:28.57%"></div></div></td></tr>
+
+</tbody>
+
+<tfoot class="bg-slate-50 font-extrabold"><tr><td class="px-4 py-3">الإجمالي</td><td class="px-4 py-3 text-center">14</td><td class="px-4 py-3">100%</td></tr></tfoot>
+
+</table>
+
+</div>
+
+
+
+<div class="overflow-hidden rounded-xl border border-slate-200">
+
+<div class="bg-[#0f2942] text-white px-4 py-3 text-sm font-bold">التوزيع حسب الوردية وموقع العمل</div>
+
+<table class="w-full text-sm text-center">
+
+<thead class="bg-slate-50 text-slate-600"><tr><th class="px-2 py-3 text-right">الموقع</th><th class="px-2 py-3">صباحية</th><th class="px-2 py-3">مسائية</th><th class="px-2 py-3">ليلية</th><th class="px-2 py-3">الإجمالي</th></tr></thead>
+
+<tbody class="divide-y divide-slate-100">
+
+<tr><td class="px-2 py-3 text-right font-semibold">HSE Office</td><td class="px-2 py-3">2</td><td class="px-2 py-3">0</td><td class="px-2 py-3">0</td><td class="px-2 py-3 font-bold">2</td></tr>
+
+<tr><td class="px-2 py-3 text-right font-semibold">LSCP</td><td class="px-2 py-3">6</td><td class="px-2 py-3">1</td><td class="px-2 py-3">1</td><td class="px-2 py-3 font-bold">8</td></tr>
+
+<tr><td class="px-2 py-3 text-right font-semibold">Station</td><td class="px-2 py-3">2</td><td class="px-2 py-3">1</td><td class="px-2 py-3">1</td><td class="px-2 py-3 font-bold">4</td></tr>
+
+</tbody>
+
+<tfoot class="bg-slate-50 font-extrabold"><tr><td class="px-2 py-3 text-right">الإجمالي</td><td class="px-2 py-3">10</td><td class="px-2 py-3">2</td><td class="px-2 py-3">2</td><td class="px-2 py-3">14</td></tr></tfoot>
+
+</table>
+
+</div>
+
+</div>
+
+<p class="text-[11px] text-slate-500 mt-4">ملاحظة: الأعداد أعلاه من جدول توزيع الورديات والمواقع في الهيكل التنظيمي المرفق.</p>
+
+</section>
+
+
+
+<!-- MONTHLY HSE ANALYTICS: one chart for every KPI -->
+
+<section id="monthly-analytics" class="exec-card p-5 sm:p-6 mb-6 print-break-inside-avoid">
+
+<div class="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-3 mb-5">
+
+<div><h2 class="text-lg sm:text-xl font-extrabold text-[#0f2942]">التحليل البياني الشهري لجميع مؤشرات السلامة</h2><p class="text-xs text-slate-500 mt-1">رسم مستقل لكل بند. اضغط على أي نقطة أو عمود لعرض تفاصيل الشهر.</p></div>
+
+<div class="flex flex-wrap gap-2 text-xs"><span class="rounded-lg bg-emerald-50 text-emerald-800 px-3 py-2 font-bold">بيانات شهرية فعلية</span><span class="rounded-lg bg-amber-50 text-amber-800 px-3 py-2 font-bold">يحتاج استكمال بيانات شهرية</span></div>
+
+</div>
+
+<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4">
+
+<article class="rounded-xl border border-slate-200 p-4"><h3 class="font-extrabold text-sm text-[#0f2942]">القوى العاملة الشهرية</h3><p class="text-[11px] text-slate-500 mb-3">عدد العاملين بالمشروع</p><div class="relative h-56"><canvas id="chart-workforce"></canvas></div><p class="text-[10px] text-emerald-700 mt-2 font-bold">يناير – يوليو 2026</p></article>
+
+<article class="rounded-xl border border-slate-200 p-4"><h3 class="font-extrabold text-sm text-[#0f2942]">ساعات العمل (Man-Hours)</h3><p class="text-[11px] text-slate-500 mb-3">إجمالي الساعات شهرياً</p><div class="relative h-56"><canvas id="chart-manhours"></canvas></div><p class="text-[10px] text-emerald-700 mt-2 font-bold">يناير – يوليو 2026</p></article>
+
+<article class="rounded-xl border border-slate-200 p-4"><h3 class="font-extrabold text-sm text-[#0f2942]">تصاريح العمل (PTW)</h3><p class="text-[11px] text-slate-500 mb-3">الإجمالي: 4,404 تصريح</p><div class="relative h-56"><canvas id="chart-ptw"></canvas></div><p class="text-[10px] text-amber-700 mt-2 font-bold">أدخل التوزيع الشهري لإظهار الاتجاه</p></article>
+
+<article class="rounded-xl border border-slate-200 p-4"><h3 class="font-extrabold text-sm text-[#0f2942]">ملاحظات السلامة</h3><p class="text-[11px] text-slate-500 mb-3">الإجمالي: 208 ملاحظات</p><div class="relative h-56"><canvas id="chart-observations"></canvas></div><p class="text-[10px] text-amber-700 mt-2 font-bold">أدخل التوزيع الشهري لإظهار الاتجاه</p></article>
+
+<article class="rounded-xl border border-slate-200 p-4"><h3 class="font-extrabold text-sm text-[#0f2942]">الحوادث الوشيكة (Near Miss)</h3><p class="text-[11px] text-slate-500 mb-3">عدد الحالات شهرياً</p><div class="relative h-56"><canvas id="chart-nearmiss"></canvas></div><p class="text-[10px] text-emerald-700 mt-2 font-bold">يناير – يوليو 2026</p></article>
+
+<article class="rounded-xl border border-slate-200 p-4"><h3 class="font-extrabold text-sm text-[#0f2942]">اجتماعات التوعية (TBT)</h3><p class="text-[11px] text-slate-500 mb-3">الإجمالي: 1,912 اجتماع</p><div class="relative h-56"><canvas id="chart-tbt"></canvas></div><p class="text-[10px] text-amber-700 mt-2 font-bold">أدخل التوزيع الشهري لإظهار الاتجاه</p></article>
+
+<article class="rounded-xl border border-slate-200 p-4"><h3 class="font-extrabold text-sm text-[#0f2942]">التفتيشات والجولات</h3><p class="text-[11px] text-slate-500 mb-3">عدد التفتيشات المنفذة شهرياً</p><div class="relative h-56"><canvas id="chart-inspections"></canvas></div><p class="text-[10px] text-emerald-700 mt-2 font-bold">يناير – يوليو 2026</p></article>
+
+<article class="rounded-xl border border-slate-200 p-4"><h3 class="font-extrabold text-sm text-[#0f2942]">حالات الإسعافات الأولية</h3><p class="text-[11px] text-slate-500 mb-3">عدد الحالات شهرياً</p><div class="relative h-56"><canvas id="chart-firstaid"></canvas></div><p class="text-[10px] text-emerald-700 mt-2 font-bold">يناير – يوليو 2026</p></article>
+
+<article class="rounded-xl border border-slate-200 p-4"><h3 class="font-extrabold text-sm text-[#0f2942]">إصابات LTI</h3><p class="text-[11px] text-slate-500 mb-3">الحالات المسجلة شهرياً</p><div class="relative h-56"><canvas id="chart-lti"></canvas></div><p class="text-[10px] text-emerald-700 mt-2 font-bold">صفر حالات مسجلة – يناير إلى يوليو</p></article>
+
+<article class="rounded-xl border border-slate-200 p-4"><h3 class="font-extrabold text-sm text-[#0f2942]">MTC / RWC / Fatalities</h3><p class="text-[11px] text-slate-500 mb-3">الحالات المسجلة شهرياً</p><div class="relative h-56"><canvas id="chart-otherincidents"></canvas></div><p class="text-[10px] text-emerald-700 mt-2 font-bold">صفر حالات مسجلة – يناير إلى يوليو</p></article>
+
+<article class="rounded-xl border border-slate-200 p-4"><h3 class="font-extrabold text-sm text-[#0f2942]">فحص طفايات الحريق</h3><p class="text-[11px] text-slate-500 mb-3">عدد الطفايات المفحوصة شهرياً</p><div class="relative h-56"><canvas id="chart-extinguishers"></canvas></div><p class="text-[10px] text-emerald-700 mt-2 font-bold">275 شهرياً وفق البيانات المتاحة</p></article>
+
+<article class="rounded-xl border border-slate-200 p-4"><h3 class="font-extrabold text-sm text-[#0f2942]">NCR / عدم المطابقة</h3><p class="text-[11px] text-slate-500 mb-3">الإجمالي المختصر المتاح لا يحدد كل شهر</p><div class="relative h-56"><canvas id="chart-ncr"></canvas></div><p class="text-[10px] text-amber-700 mt-2 font-bold">يلزم التوزيع الشهري وتحديد المفتوح/المغلق</p></article>
+
+</div>
+
+<div class="mt-5 rounded-xl bg-slate-50 border border-slate-200 p-4"><h3 class="font-extrabold text-sm text-[#0f2942] mb-2">مؤشرات تحتاج سجلات شهرية لاستكمال الرسم</h3><p class="text-xs text-slate-600 leading-6">PTW: 4,404 • Safety Observations: 208 • TBT: 1,912 • Management Walkthroughs: 25. هذه إجماليات فقط، ولا يمكن توزيعها على الأشهر دون بيانات المصدر.</p></div>
+
+</section>
+
+
+
+<!-- SECTION 3: HSE ORGANIZATIONAL CHART -->
+
+<section aria-label="الهيكل التنظيمي لقسم السلامة" class="exec-card p-5 sm:p-6 mb-6 print-break-inside-avoid">
+
+<div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 mb-6">
+
+<div>
+
+<h2 class="text-base sm:text-lg font-extrabold text-[#0f2942]">الهيكل التنظيمي لقسم السلامة (HSE Department Organizational Chart)</h2>
+
+<p class="text-xs text-slate-500 mt-1">التسلسل الإداري وأسماء فريق السلامة وفق المخطط التنظيمي المرفق</p>
+
+</div>
+
+<span class="inline-flex items-center rounded-full bg-blue-50 text-blue-800 px-3 py-1.5 text-xs font-bold">14 اسماً بالهيكل</span>
+
+</div>
+
+<div class="org-chart overflow-x-auto pb-2">
+
+<div class="min-w-[680px]">
+
+<div class="org-top">
+
+<div class="org-node manager"><div class="org-name">Ahmed Baqrawan</div><div class="org-role">HSE Manager</div></div>
+
+</div>
+
+<div class="org-branches">
+
+<div class="org-branch">
+
+<div class="org-node"><div class="org-name">Abdul Majeed AlGhamdi</div><div class="org-role">HSE Supervisor</div></div>
+
+<div class="org-children">
+
+<div class="org-node officer"><div class="org-name">Hamed Aburzizah</div><div class="org-role">Safety Officers</div></div>
+
+<div class="org-grandchildren">
+
+<div class="org-node sub"><div c
+
+تم استلام الجزء الأول من ملف index.html بنجاح، ويظهر فيه هيكل لوحة مؤشرات الأداء والسلامة (HSE KPI) لمشروع محطة قطار مكة المكرمة (SBG)، وأقسام القوى العاملة، والتحليل البياني الشهري، وبداية الهيكل التنظيمي (حيث ينقطع الكود حاليًا داخل فرع Hamed Aburzizah).   
+image_b3c7e5.png
+
+أرسل بقية الكود (من مكان انقطاعه في الهيكل التنظيمي حتى نهاية </html>) لأقوم بدمج:
+
+إضافة chartjs-plugin-datalabels في <head> مع مكتبة Chart.js.   
+image_b3c7e5.png
+
+نظام تحكم موحد واحترافي لجميع الرسوم البيانية (تغيير نوع الرسم bar / line / doughnut / pie، الألوان والتدرجات اللونية، تنسيق الأرقام والفواصل والوحدات، وإظهار القيم مباشرة فوق العناصر أو إخفاؤها) مع الحفاظ الكامل على رسوم القوى العاملة والتحليل البياني الشهري ولوحة التحكم والطباعة.
+
+أرسل الجزء المتبقي الآن لنكمل الدمج بالكامل.
+
+<!DOCTYPE html>
+
+<html lang="ar" dir="rtl">
+
+<head>
+
+<meta charset="UTF-8" />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+<title>لوحة مؤشرات الأداء والسلامة (HSE KPI) — مشروع محطة قطار مكة المكرمة (SBG)</title>
+
+
+
+<!-- Google Fonts: Arabic Executive Typography -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+
+
+<!-- Tailwind CSS -->
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+
+
+<!-- Chart.js -->
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+
+
+
+<script>
+
+tailwind.config = {
+
+theme: {
+
+extend: {
+
+fontFamily: {
+
+sans: ['Cairo', 'IBM Plex Sans Arabic', 'Tahoma', 'sans-serif'],
+
+},
+
+colors: {
+
+sbgNavy: '#0f2942',
+
+sbgSlate: '#1e3a5f',
+
+sbgEmerald: '#0d7a5f',
+
+sbgAmber: '#c47f17',
+
+}
+
+}
+
+}
+
+};
+
+</script>
+
+
+
+<style>
+
+/* Base RTL & Tabular Numbers Styling */
+
+body {
+
+font-family: 'Cairo', 'IBM Plex Sans Arabic', Tahoma, sans-serif;
+
+background-color: #f4f7fa;
+
+color: #0f172a;
+
+font-variant-numeric: tabular-nums;
+
+}
+
+
+
+.tabular-nums {
+
+font-variant-numeric: tabular-nums;
+
+}
+
+
+
+/* Subtle Card Elevation & Hover Transitions */
+
+.exec-card {
+
+background: #ffffff;
+
+border: 1px solid #e2e8f0;
+
+border-radius: 1rem;
+
+box-shadow: 0 2px 10px -2px rgba(15, 41, 66, 0.05), 0 1px 3px 0 rgba(15, 41, 66, 0.03);
+
+transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+
+}
+
+
+
+.exec-card:hover {
+
+border-color: #cbd5e1;
+
+box-shadow: 0 8px 20px -4px rgba(15, 41, 66, 0.08);
+
+}
+
+
+
+/* Active Tab & Filter Pill Styling */
+
+.nav-tab.active {
+
+background-color: #0f2942;
+
+color: #ffffff;
+
+box-shadow: 0 4px 12px rgba(15, 41, 66, 0.18);
+
+}
+
+
+
+.period-pill.active {
+
+background-color: #0d7a5f;
+
+color: #ffffff;
+
+border-color: #0d7a5f;
+
+}
+
+
+
+/* Custom Scrollbar for Wide Tables on Mobile */
+
+.table-scroll::-webkit-scrollbar {
+
+height: 6px;
+
+}
+
+.table-scroll::-webkit-scrollbar-track {
+
+background: #f1f5f9;
+
+border-radius: 9999px;
+
+}
+
+.table-scroll::-webkit-scrollbar-thumb {
+
+background: #cbd5e1;
+
+border-radius: 9999px;
+
+}
+
+
+
+/* Print Styles for Executive Office Display / Reporting */
+
+@media print {
+
+body {
+
+background: #ffffff !important;
+
+color: #000000 !important;
+
+font-size: 11pt;
+
+}
+
+.no-print {
+
+display: none !important;
+
+}
+
+.print-break-inside-avoid {
+
+break-inside: avoid;
+
+page-break-inside: avoid;
+
+}
+
+.exec-card {
+
+box-shadow: none !important;
+
+border: 1px solid #cbd5e1 !important;
+
+}
+
+header {
+
+background: #0f2942 !important;
+
+-webkit-print-color-adjust: exact;
+
+print-color-adjust: exact;
+
+}
+
+.badge-print {
+
+-webkit-print-color-adjust: exact;
+
+print-color-adjust: exact;
+
+}
+
+}
+
+
+
+/* HSE organizational chart */
+
+.org-chart { direction:ltr; }
+
+.org-node { background:#e7f5f5; border:1px solid #8fc8ca; border-radius:14px; padding:12px 14px; text-align:center; box-shadow:0 4px 0 rgba(15,41,66,.16); min-width:150px; }
+
+.org-node.manager { background:#f0dcf7; border-color:#c99bd8; min-width:220px; }
+
+.org-node.officer { background:#fce7f3; border-color:#e7a8c7; }
+
+.org-node.sub { background:#fff4cf; border-color:#e4d28c; }
+
+.org-name { color:#bd4055; font-weight:800; font-size:14px; line-height:1.35; }
+
+.org-node.manager .org-name { color:#273c9b; font-size:17px; }
+
+.org-role { color:#172033; font-size:12px; font-weight:700; margin-top:4px; }
+
+.org-top { display:flex; justify-content:center; margin-bottom:22px; position:relative; }
+
+.org-top:after { content:''; position:absolute; top:100%; height:22px; border-left:2px solid #c084a5; }
+
+.org-branches { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; position:relative; padding-top:18px; }
+
+.org-branches:before { content:''; position:absolute; top:0; left:16.66%; right:16.66%; border-top:2px solid #c084a5; }
+
+.org-branch { display:flex; flex-direction:column; align-items:center; gap:12px; min-width:0; position:relative; }
+
+.org-branch:before { content:''; position:absolute; top:-18px; height:18px; border-left:2px solid #c084a5; }
+
+.org-children { width:100%; display:flex; flex-direction:column; align-items:center; gap:10px; padding-top:12px; border-top:2px solid #d8a8be; }
+
+.org-children .org-node { width:min(100%,210px); }
+
+.org-grandchildren { display:flex; flex-direction:column; align-items:center; gap:9px; width:100%; padding-top:10px; border-top:1px dashed #d8a8be; }
+
+@media(max-width:760px){ .org-branches{grid-template-columns:1fr;gap:22px;padding-top:0}.org-branches:before,.org-branch:before,.org-top:after{display:none}.org-branch{border-top:2px solid #d8a8be;padding-top:14px}.org-node{width:min(100%,280px)} }
+
+@media print { .org-node{box-shadow:none;break-inside:avoid}.org-branches{gap:8px}.org-name{font-size:11px}.org-role{font-size:10px}.org-node{padding:8px 6px;min-width:0} }
+
+
+
+.detail-click{cursor:pointer;position:relative;transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease}
+
+.detail-click:hover{transform:translateY(-2px);border-color:#0d7a5f!important;box-shadow:0 8px 22px rgba(15,41,66,.12)}
+
+.detail-click:focus{outline:3px solid rgba(13,122,95,.35);outline-offset:2px}
+
+.detail-hint{font-size:10px;color:#0d7a5f;font-weight:800;margin-top:8px}
+
+#detailModal{z-index:1000}
+
+@media print{#detailModal{display:none!important}.detail-hint{display:none!important}}
+
+</style>
+
+</head>
+
+<body class="min-h-screen flex flex-col selection:bg-emerald-100 selection:text-emerald-900">
+
+<div class="sticky top-0 z-40 bg-[#0f2942] text-white shadow-lg no-print"><div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3"><div class="font-extrabold text-sm">HSE MANAGEMENT SYSTEM <span class="text-emerald-300 text-xs">| ADMIN ENABLED</span></div><div class="flex gap-2"><button id="langToggle" class="px-3 py-2 rounded-lg bg-white/10 text-xs font-bold">العربية / English</button><button id="adminOpen" class="px-4 py-2 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-xs font-extrabold">⚙ لوحة التحكم / Admin</button></div></div></div>
+
+
+
+
+
+<!-- Top Executive Header -->
+
+<header class="bg-gradient-to-l from-[#0b1f33] via-[#0f2942] to-[#163859] text-white border-b border-slate-700/60">
+
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+
+<div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-5">
+
+<!-- Project & Organization Identity -->
+
+<div class="space-y-2">
+
+<div class="inline-flex flex-wrap items-center gap-2 text-xs font-semibold bg-white/10 border border-white/15 px-3 py-1 rounded-full text-emerald-200">
+
+<span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+
+<span>مجموعة بن لادن السعودية (SBG)</span>
+
+<span class="text-white/40">•</span>
+
+<span>قطار الحرمين السريع</span>
+
+</div>
+
+<h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-white">
+
+مشروع محطة قطار مكة المكرمة
+
+</h1>
+
+<p class="text-sm sm:text-base text-slate-300 max-w-3xl">
+
+لوحة مؤشرات الأداء والسلامة والصحة المهنية والبيئة (HSE &amp; Project KPI) — متابعة الفترة من يناير إلى نوفمبر 2026 والمراحل المستهدفة حتى 30 أبريل 2027
+
+</p>
+
+</div>
+
+
+
+<!-- Executive Status & Print Action -->
+
+<div class="flex flex-wrap items-center gap-3 no-print">
+
+<div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-xl px-4 py-2.5 text-right">
+
+<div class="text-[11px] text-slate-300">حالة الاعتماد والرقابة</div>
+
+<div class="text-sm font-bold text-emerald-300 flex items-center gap-1.5">
+
+<span>متابعة تنفيذية نشطة</span>
+
+<span>✓</span>
+
+</div>
+
+</div>
+
+<button
+
+type="button"
+
+onclick="window.print()"
+
+class="inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-500 active:bg-emerald-700 text-white font-bold text-sm px-4 py-3 rounded-xl shadow-lg shadow-emerald-950/30 transition cursor-pointer"
+
+>
+
+<svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+
+<path stroke-linecap="round" stroke-linejoin="round" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z" />
+
+</svg>
+
+<span>طباعة / تصدير التقرير</span>
+
+</button>
+
+</div>
+
+</div>
+
+
+
+<!-- Interactive Navigation Tabs & Period Selector Bar -->
+
+<div class="mt-6 pt-5 border-t border-white/10 flex flex-col md:flex-row md:items-center md:justify-between gap-4 no-print">
+
+<!-- View Switcher Tabs -->
+
+<div class="flex flex-wrap items-center gap-2 bg-white/10 p-1.5 rounded-2xl border border-white/10" role="tablist" aria-label="أقسام لوحة التحكم">
+
+<button
+
+type="button"
+
+data-tab="overview"
+
+class="nav-tab active px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition cursor-pointer"
+
+>
+
+نظرة عامة شاملة
+
+</button>
+
+<button
+
+type="button"
+
+data-tab="kpis"
+
+class="nav-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-bold text-slate-200 hover:text-white transition cursor-pointer"
+
+>
+
+مؤشرات السلامة والـ KPIs
+
+</button>
+
+<button
+
+type="button"
+
+data-tab="campaigns"
+
+class="nav-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-bold text-slate-200 hover:text-white transition cursor-pointer"
+
+>
+
+الحملات والتدريب والامتثال
+
+</button>
+
+</div>
+
+
+
+<!-- Reporting Period Filter Pills -->
+
+<div class="flex flex-wrap items-center gap-2">
+
+<span class="text-xs text-slate-300 font-semibold ml-1">نطاق المتابعة:</span>
+
+<button
+
+type="button"
+
+data-period="jan_oct"
+
+class="period-pill active text-xs font-bold px-3 py-1.5 rounded-lg border border-white/20 bg-white/5 text-white hover:bg-white/15 transition cursor-pointer"
+
+>
+
+تراكمي يناير – أكتوبر 2026
+
+</button>
+
+<button
+
+type="button"
+
+data-period="nov_campaign"
+
+class="period-pill text-xs font-bold px-3 py-1.5 rounded-lg border border-white/20 bg-white/5 text-white hover:bg-white/15 transition cursor-pointer"
+
+>
+
+إبراز حملات نوفمبر 2026
+
+</button>
+
+<button
+
+type="button"
+
+data-period="milestone_2027"
+
+class="period-pill text-xs font-bold px-3 py-1.5 rounded-lg border border-white/20 bg-white/5 text-white hover:bg-white/15 transition cursor-pointer"
+
+>
+
+مرحلة الإنجاز حتى 30 أبريل 2027
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</header>
+
+
+
+<!-- Main Dashboard Container -->
+
+<main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-7 space-y-7">
+
+
+
+<!-- Active Context Banner (Updates dynamically with Period Selector) -->
+
+<div id="contextBanner" class="exec-card p-4 sm:px-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 border-r-4 border-r-emerald-600 print-break-inside-avoid">
+
+<div class="flex items-start sm:items-center gap-3">
+
+<div class="w-9 h-9 rounded-xl bg-emerald-50 text-emerald-700 flex items-center justify-center shrink-0 font-extrabold text-sm">
+
+HSE
+
+</div>
+
+<div>
+
+<div id="contextTitle" class="text-sm font-extrabold text-slate-900">
+
+الإطار المرجعي النشط: التقرير البيئي والصحي والمهني الشهري (MER) والتراكمي (يناير – أكتوبر 2026)
+
+</div>
+
+<div id="contextSubtitle" class="text-xs text-slate-600 mt-0.5">
+
+إجمالي ساعات العمل الآمنة المسجلة: 3,253,540 ساعة، مع استمرارية 454 يوماً دون إصابات مضيعة للوقت (LTI-Free) وتقدم إنجاز المشروع إلى 98.8%.
+
+</div>
+
+</div>
+
+</div>
+
+<span id="contextBadge" class="inline-flex items-center self-start sm:self-center text-xs font-bold px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 badge-print shrink-0">
+
+مؤشرات معتمدة • 2026
+
+</span>
+
+</div>
+
+
+
+<!-- SECTION 1: TOP KPI CARDS (Always Visible Across Views) -->
+
+<section aria-label="المؤشرات الرئيسية" class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-5 print-break-inside-avoid">
+
+
+
+<!-- KPI 1: Safe Man-Hours -->
+
+<article class="exec-card p-5 relative overflow-hidden">
+
+<div class="flex items-center justify-between mb-3">
+
+<span class="text-xs font-bold uppercase tracking-wider text-slate-500">ساعات العمل الآمنة</span>
+
+<span class="w-9 h-9 rounded-xl bg-blue-50 text-blue-700 flex items-center justify-center">
+
+<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+
+<path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+
+</svg>
+
+</span>
+
+</div>
+
+<div class="text-2xl sm:text-3xl font-extrabold text-[#0f2942] tabular-nums">
+
+3,253,540
+
+</div>
+
+<div class="text-xs font-bold text-slate-700 mt-1">ساعة عمل آمنة</div>
+
+<div class="mt-3 pt-3 border-t border-slate-100 flex items-center justify-between text-xs text-slate-500">
+
+<span>تراكمي يناير – أكتوبر 2026</span>
+
+<span class="text-emerald-700 font-bold bg-emerald-50 px-2 py-0.5 rounded-md badge-print">أداء آمن</span>
+
+</div>
+
+</article>
+
+
+
+<!-- KPI 2: LTI-Free Days -->
+
+<article class="exec-card p-5 relative overflow-hidden">
+
+<div class="flex items-center justify-between mb-3">
+
+<span class="text-xs font-bold uppercase tracking-wider text-slate-500">أيام بدون إصابات مضيعة للوقت</span>
+
+<span class="w-9 h-9 rounded-xl bg-emerald-50 text-emerald-700 flex items-center justify-center">
+
+<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+
+<path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+
+</svg>
+
+</span>
+
+</div>
+
+<div class="text-2xl sm:text-3xl font-extrabold text-emerald-700 tabular-nums">
+
+454
+
+</div>
+
+<div class="text-xs font-bold text-slate-700 mt-1">يوم دون إصابات (LTI-Free Days)</div>
+
+<div class="mt-3 pt-3 border-t border-slate-100 flex items-center justify-between text-xs text-slate-500">
+
+<span>استمرارية السلامة الميدانية</span>
+
+<span class="text-emerald-700 font-bold bg-emerald-50 px-2 py-0.5 rounded-md badge-print">0 إصابة LTI</span>
+
+</div>
+
+</article>
+
+
+
+<!-- KPI 3: Project Completion -->
+
+<article class="exec-card p-5 relative overflow-hidden">
+
+<div class="flex items-center justify-between mb-3">
+
+<span class="text-xs font-bold uppercase tracking-wider text-slate-500">نسبة إنجاز المشروع</span>
+
+<span class="w-9 h-9 rounded-xl bg-amber-50 text-amber-700 flex items-center justify-center">
+
+<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+
+<path stroke-linecap="round" stroke-linejoin="round" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" />
+
+</svg>
+
+</span>
+
+</div>
+
+<div class="text-2xl sm:text-3xl font-extrabold text-[#0f2942] tabular-nums">
+
+98.8%
+
+</div>
+
+<div class="w-full bg-slate-100 h-2 rounded-full mt-2 overflow-hidden">
+
+<div class="bg-[#0f2942] h-full rounded-full" style="width: 98.8%;"></div>
+
+</div>
+
+<div class="mt-3 pt-2.5 border-t border-slate-100 flex items-center justify-between text-xs text-slate-500">
+
+<span>الموعد المستهدف: 30 أبريل 2027</span>
+
+<span class="text-amber-800 font-bold bg-amber-50 px-2 py-0.5 rounded-md badge-print">1.2% متبقي</span>
+
+</div>
+
+</article>
+
+
+
+<!-- KPI 4: Seasonal Influenza Vaccination Coverage -->
+
+<article class="exec-card p-5 relative overflow-hidden">
+
+<div class="flex items-center justify-between mb-3">
+
+<span class="text-xs font-bold uppercase tracking-wider text-slate-500">حملة التطعيم ضد الإنفلونزا</span>
+
+<span class="w-9 h-9 rounded-xl bg-teal-50 text-teal-700 flex items-center justify-center">
+
+<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+
+<path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+
+</svg>
+
+</span>
+
+</div>
+
+<div class="text-2xl sm:text-3xl font-extrabold text-teal-700 tabular-nums">
+
+100%
+
+</div>
+
+<div class="text-xs font-bold text-slate-700 mt-1">105 من 105 موظف • عيادة المشروع</div>
+
+<div class="mt-3 pt-3 border-t border-slate-100 flex items-center justify-between text-xs text-slate-500">
+
+<span>بتاريخ 11 نوفمبر 2026</span>
+
+<span class="text-teal-800 font-bold bg-teal-50 px-2 py-0.5 rounded-md badge-print">تغطية كاملة</span>
+
+</div>
+
+</article>
+
+
+
+</section>
+
+
+
+<!-- Detailed manpower visualizations -->
+
+<section id="manpower-visuals" class="grid grid-cols-1 lg:grid-cols-2 gap-6 print-break-inside-avoid">
+
+<article class="exec-card p-5 sm:p-6 detail-click" tabindex="0" role="button" data-detail-title="توزيع أفراد السلامة حسب الورديات" data-detail-desc="إجمالي فريق السلامة 14 فرداً موزعين على الورديات وفق البيانات المسجلة في لوحة المتابعة.">
+
+<h2 class="text-base font-extrabold text-[#0f2942] mb-1">التوزيع البياني حسب الورديات</h2><p class="text-xs text-slate-500 mb-4">اضغط على الرسم لعرض التفاصيل</p>
+
+<div class="relative h-64"><canvas id="manpowerShiftChart"></canvas></div><div class="detail-hint">اضغط لعرض التفاصيل والتحليل</div>
+
+</article>
+
+<article class="exec-card p-5 sm:p-6 detail-click" tabindex="0" role="button" data-detail-title="توزيع أفراد السلامة حسب مواقع العمل" data-detail-desc="توزيع القوة العاملة المسجل: HSE Office عدد 2، LSCP عدد 8، Station عدد 4.">
+
+<h2 class="text-base font-extrabold text-[#0f2942] mb-1">التوزيع البياني حسب مواقع العمل</h2><p class="text-xs text-slate-500 mb-4">اضغط على الرسم لعرض التفاصيل</p>
+
+<div class="relative h-64"><canvas id="manpowerLocationChart"></canvas></div><div class="detail-hint">اضغط لعرض التفاصيل والتحليل</div>
+
+</article>
+
+</section>
+
+
+
+<!-- SECTION 2: HSE MANPOWER -->
+
+<section aria-label="القوى العاملة بقسم السلامة" class="exec-card p-5 sm:p-6 print-break-inside-avoid">
+
+<div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 mb-5">
+
+<div>
+
+<h2 class="text-base sm:text-lg font-extrabold text-[#0f2942]">القوى العاملة بقسم السلامة (HSE Manpower)</h2>
+
+<p class="text-xs text-slate-500 mt-1">توزيع أفراد السلامة حسب الورديات ومواقع العمل وفق الهيكل التنظيمي المرفق</p>
+
+</div>
+
+<span class="inline-flex items-center rounded-full bg-emerald-50 text-emerald-800 px-3 py-1.5 text-xs font-bold">إجمالي القوة العاملة: 14 فرداً</span>
+
+</div>
+
+
+
+<div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4 mb-5">
+
+<article class="rounded-xl border border-slate-200 bg-slate-50 p-4">
+
+<div class="text-xs font-bold text-slate-500">إجمالي أفراد السلامة</div>
+
+<div class="text-3xl font-extrabold text-[#0f2942] mt-1 tabular-nums">14</div>
+
+<div class="text-xs text-slate-500 mt-1">جميع المواقع والورديات</div>
+
+</article>
+
+<article class="rounded-xl border border-slate-200 p-4">
+
+<div class="text-xs font-bold text-slate-500">الوردية الصباحية</div>
+
+<div class="text-3xl font-extrabold text-blue-700 mt-1 tabular-nums">10</div>
+
+<div class="text-xs text-slate-500 mt-1">من إجمالي الفريق</div>
+
+</article>
+
+<article class="rounded-xl border border-slate-200 p-4">
+
+<div class="text-xs font-bold text-slate-500">الوردية المسائية</div>
+
+<div class="text-3xl font-extrabold text-amber-700 mt-1 tabular-nums">2</div>
+
+<div class="text-xs text-slate-500 mt-1">من إجمالي الفريق</div>
+
+</article>
+
+<article class="rounded-xl border border-slate-200 p-4">
+
+<div class="text-xs font-bold text-slate-500">الوردية الليلية</div>
+
+<div class="text-3xl font-extrabold text-violet-700 mt-1 tabular-nums">2</div>
+
+<div class="text-xs text-slate-500 mt-1">من إجمالي الفريق</div>
+
+</article>
+
+</div>
+
+
+
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-5">
+
+<div class="overflow-hidden rounded-xl border border-slate-200">
+
+<div class="bg-[#0f2942] text-white px-4 py-3 text-sm font-bold">التوزيع حسب موقع العمل</div>
+
+<table class="w-full text-sm text-right">
+
+<thead class="bg-slate-50 text-slate-600"><tr><th class="px-4 py-3">الموقع</th><th class="px-4 py-3 text-center">العدد</th><th class="px-4 py-3">النسبة</th></tr></thead>
+
+<tbody class="divide-y divide-slate-100">
+
+<tr><td class="px-4 py-3 font-semibold">HSE Office</td><td class="px-4 py-3 text-center font-bold tabular-nums">2</td><td class="px-4 py-3"><div class="h-2 rounded-full bg-slate-100"><div class="h-2 rounded-full bg-blue-600" style="width:14.29%"></div></div></td></tr>
+
+<tr><td class="px-4 py-3 font-semibold">LSCP</td><td class="px-4 py-3 text-center font-bold tabular-nums">8</td><td class="px-4 py-3"><div class="h-2 rounded-full bg-slate-100"><div class="h-2 rounded-full bg-emerald-600" style="width:57.14%"></div></div></td></tr>
+
+<tr><td class="px-4 py-3 font-semibold">Station</td><td class="px-4 py-3 text-center font-bold tabular-nums">4</td><td class="px-4 py-3"><div class="h-2 rounded-full bg-slate-100"><div class="h-2 rounded-full bg-amber-500" style="width:28.57%"></div></div></td></tr>
+
+</tbody>
+
+<tfoot class="bg-slate-50 font-extrabold"><tr><td class="px-4 py-3">الإجمالي</td><td class="px-4 py-3 text-center">14</td><td class="px-4 py-3">100%</td></tr></tfoot>
+
+</table>
+
+</div>
+
+
+
+<div class="overflow-hidden rounded-xl border border-slate-200">
+
+<div class="bg-[#0f2942] text-white px-4 py-3 text-sm font-bold">التوزيع حسب الوردية وموقع العمل</div>
+
+<table class="w-full text-sm text-center">
+
+<thead class="bg-slate-50 text-slate-600"><tr><th class="px-2 py-3 text-right">الموقع</th><th class="px-2 py-3">صباحية</th><th class="px-2 py-3">مسائية</th><th class="px-2 py-3">ليلية</th><th class="px-2 py-3">الإجمالي</th></tr></thead>
+
+<tbody class="divide-y divide-slate-100">
+
+<tr><td class="px-2 py-3 text-right font-semibold">HSE Office</td><td class="px-2 py-3">2</td><td class="px-2 py-3">0</td><td class="px-2 py-3">0</td><td class="px-2 py-3 font-bold">2</td></tr>
+
+<tr><td class="px-2 py-3 text-right font-semibold">LSCP</td><td class="px-2 py-3">6</td><td class="px-2 py-3">1</td><td class="px-2 py-3">1</td><td class="px-2 py-3 font-bold">8</td></tr>
+
+<tr><td class="px-2 py-3 text-right font-semibold">Station</td><td class="px-2 py-3">2</td><td class="px-2 py-3">1</td><td class="px-2 py-3">1</td><td class="px-2 py-3 font-bold">4</td></tr>
+
+</tbody>
+
+<tfoot class="bg-slate-50 font-extrabold"><tr><td class="px-2 py-3 text-right">الإجمالي</td><td class="px-2 py-3">10</td><td class="px-2 py-3">2</td><td class="px-2 py-3">2</td><td class="px-2 py-3">14</td></tr></tfoot>
+
+</table>
+
+</div>
+
+</div>
+
+<p class="text-[11px] text-slate-500 mt-4">ملاحظة: الأعداد أعلاه من جدول توزيع الورديات والمواقع في الهيكل التنظيمي المرفق.</p>
+
+</section>
+
+
+
+<!-- MONTHLY HSE ANALYTICS: one chart for every KPI -->
+
+<section id="monthly-analytics" class="exec-card p-5 sm:p-6 mb-6 print-break-inside-avoid">
+
+<div class="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-3 mb-5">
+
+<div><h2 class="text-lg sm:text-xl font-extrabold text-[#0f2942]">التحليل البياني الشهري لجميع مؤشرات السلامة</h2><p class="text-xs text-slate-500 mt-1">رسم مستقل لكل بند. اضغط على أي نقطة أو عمود لعرض تفاصيل الشهر.</p></div>
+
+<div class="flex flex-wrap gap-2 text-xs"><span class="rounded-lg bg-emerald-50 text-emerald-800 px-3 py-2 font-bold">بيانات شهرية فعلية</span><span class="rounded-lg bg-amber-50 text-amber-800 px-3 py-2 font-bold">يحتاج استكمال بيانات شهرية</span></div>
+
+</div>
+
+<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4">
+
+<article class="rounded-xl border border-slate-200 p-4"><h3 class="font-extrabold text-sm text-[#0f2942]">القوى العاملة الشهرية</h3><p class="text-[11px] text-slate-500 mb-3">عدد العاملين بالمشروع</p><div class="relative h-56"><canvas id="chart-workforce"></canvas></div><p class="text-[10px] text-emerald-700 mt-2 font-bold">يناير – يوليو 2026</p></article>
+
+<article class="rounded-xl border border-slate-200 p-4"><h3 class="font-extrabold text-sm text-[#0f2942]">ساعات العمل (Man-Hours)</h3><p class="text-[11px] text-slate-500 mb-3">إجمالي الساعات شهرياً</p><div class="relative h-56"><canvas id="chart-manhours"></canvas></div><p class="text-[10px] text-emerald-700 mt-2 font-bold">يناير – يوليو 2026</p></article>
+
+<article class="rounded-xl border border-slate-200 p-4"><h3 class="font-extrabold text-sm text-[#0f2942]">تصاريح العمل (PTW)</h3><p class="text-[11px] text-slate-500 mb-3">الإجمالي: 4,404 تصريح</p><div class="relative h-56"><canvas id="chart-ptw"></canvas></div><p class="text-[10px] text-amber-700 mt-2 font-bold">أدخل التوزيع الشهري لإظهار الاتجاه</p></article>
+
+<article class="rounded-xl border border-slate-200 p-4"><h3 class="font-extrabold text-sm text-[#0f2942]">ملاحظات السلامة</h3><p class="text-[11px] text-slate-500 mb-3">الإجمالي: 208 ملاحظات</p><div class="relative h-56"><canvas id="chart-observations"></canvas></div><p class="text-[10px] text-amber-700 mt-2 font-bold">أدخل التوزيع الشهري لإظهار الاتجاه</p></article>
+
+<article class="rounded-xl border border-slate-200 p-4"><h3 class="font-extrabold text-sm text-[#0f2942]">الحوادث الوشيكة (Near Miss)</h3><p class="text-[11px] text-slate-500 mb-3">عدد الحالات شهرياً</p><div class="relative h-56"><canvas id="chart-nearmiss"></canvas></div><p class="text-[10px] text-emerald-700 mt-2 font-bold">يناير – يوليو 2026</p></article>
+
+<article class="rounded-xl border border-slate-200 p-4"><h3 class="font-extrabold text-sm text-[#0f2942]">اجتماعات التوعية (TBT)</h3><p class="text-[11px] text-slate-500 mb-3">الإجمالي: 1,912 اجتماع</p><div class="relative h-56"><canvas id="chart-tbt"></canvas></div><p class="text-[10px] text-amber-700 mt-2 font-bold">أدخل التوزيع الشهري لإظهار الاتجاه</p></article>
+
+<article class="rounded-xl border border-slate-200 p-4"><h3 class="font-extrabold text-sm text-[#0f2942]">التفتيشات والجولات</h3><p class="text-[11px] text-slate-500 mb-3">عدد التفتيشات المنفذة شهرياً</p><div class="relative h-56"><canvas id="chart-inspections"></canvas></div><p class="text-[10px] text-emerald-700 mt-2 font-bold">يناير – يوليو 2026</p></article>
+
+<article class="rounded-xl border border-slate-200 p-4"><h3 class="font-extrabold text-sm text-[#0f2942]">حالات الإسعافات الأولية</h3><p class="text-[11px] text-slate-500 mb-3">عدد الحالات شهرياً</p><div class="relative h-56"><canvas id="chart-firstaid"></canvas></div><p class="text-[10px] text-emerald-700 mt-2 font-bold">يناير – يوليو 2026</p></article>
+
+<article class="rounded-xl border border-slate-200 p-4"><h3 class="font-extrabold text-sm text-[#0f2942]">إصابات LTI</h3><p class="text-[11px] text-slate-500 mb-3">الحالات المسجلة شهرياً</p><div class="relative h-56"><canvas id="chart-lti"></canvas></div><p class="text-[10px] text-emerald-700 mt-2 font-bold">صفر حالات مسجلة – يناير إلى يوليو</p></article>
+
+<article class="rounded-xl border border-slate-200 p-4"><h3 class="font-extrabold text-sm text-[#0f2942]">MTC / RWC / Fatalities</h3><p class="text-[11px] text-slate-500 mb-3">الحالات المسجلة شهرياً</p><div class="relative h-56"><canvas id="chart-otherincidents"></canvas></div><p class="text-[10px] text-emerald-700 mt-2 font-bold">صفر حالات مسجلة – يناير إلى يوليو</p></article>
+
+<article class="rounded-xl border border-slate-200 p-4"><h3 class="font-extrabold text-sm text-[#0f2942]">فحص طفايات الحريق</h3><p class="text-[11px] text-slate-500 mb-3">عدد الطفايات المفحوصة شهرياً</p><div class="relative h-56"><canvas id="chart-extinguishers"></canvas></div><p class="text-[10px] text-emerald-700 mt-2 font-bold">275 شهرياً وفق البيانات المتاحة</p></article>
+
+<article class="rounded-xl border border-slate-200 p-4"><h3 class="font-extrabold text-sm text-[#0f2942]">NCR / عدم المطابقة</h3><p class="text-[11px] text-slate-500 mb-3">الإجمالي المختصر المتاح لا يحدد كل شهر</p><div class="relative h-56"><canvas id="chart-ncr"></canvas></div><p class="text-[10px] text-amber-700 mt-2 font-bold">يلزم التوزيع الشهري وتحديد المفتوح/المغلق</p></article>
+
+</div>
+
+<div class="mt-5 rounded-xl bg-slate-50 border border-slate-200 p-4"><h3 class="font-extrabold text-sm text-[#0f2942] mb-2">مؤشرات تحتاج سجلات شهرية لاستكمال الرسم</h3><p class="text-xs text-slate-600 leading-6">PTW: 4,404 • Safety Observations: 208 • TBT: 1,912 • Management Walkthroughs: 25. هذه إجماليات فقط، ولا يمكن توزيعها على الأشهر دون بيانات المصدر.</p></div>
+
+</section>
+
+
+
+<!-- SECTION 3: HSE ORGANIZATIONAL CHART -->
+
+<section aria-label="الهيكل التنظيمي لقسم السلامة" class="exec-card p-5 sm:p-6 mb-6 print-break-inside-avoid">
+
+<div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 mb-6">
+
+<div>
+
+<h2 class="text-base sm:text-lg font-extrabold text-[#0f2942]">الهيكل التنظيمي لقسم السلامة (HSE Department Organizational Chart)</h2>
+
+<p class="text-xs text-slate-500 mt-1">التسلسل الإداري وأسماء فريق السلامة وفق المخطط التنظيمي المرفق</p>
+
+</div>
+
+<span class="inline-flex items-center rounded-full bg-blue-50 text-blue-800 px-3 py-1.5 text-xs font-bold">14 اسماً بالهيكل</span>
+
+</div>
+
+<div class="org-chart overflow-x-auto pb-2">
+
+<div class="min-w-[680px]">
+
+<div class="org-top">
+
+<div class="org-node manager"><div class="org-name">Ahmed Baqrawan</div><div class="org-role">HSE Manager</div></div>
+
+</div>
+
+<div class="org-branches">
+
+<div class="org-branch">
+
+<div class="org-node"><div class="org-name">Abdul Majeed AlGhamdi</div><div class="org-role">HSE Supervisor</div></div>
+
+<div class="org-children">
+
+<div class="org-node officer"><div class="org-name">Hamed Aburzizah</div><div class="org-role">Safety Officers</div></div>
+
+<div class="org-grandchildren">
+
+<div class="org-node sub"><div c
+
+أهلاً بك. وصلني في رسالتك نفس الجزء الأول من الكود (وينتهي عند <div c في الهيكل التنظيمي)، ولم يصل الجزء الثاني بعد.
+
+حتى أتمكن من تسليمك الملف الكامل المتكامل الذي يضم:
+
+مكتبة chartjs-plugin-datalabels لإظهار الأرقام والوحدات بوضوح على الرسوم البيانية.
+
+لوحة تحكم موحدة واحترافية لجميع الرسوم البيانية (اختيار نوع الرسم bar / line / doughnut / pie، الألوان والتدرجات اللونية، الفواصل والوحدات، وإظهار أو إخفاء القيم فوق الأعمدة/النقاط) مع الحفاظ الكامل على الرسوم الحالية (manpowerShiftChart، manpowerLocationChart، ورسوم التحليل الشهري الـ 12).
+
+بقية أقسام الصفحة والسكربتات الأصلية دون حذف أي شيء.
+
+أرسل الجزء الثاني من الكود (من بعد <div c حتى نهاية </html>)، وإذا كان لديك أي تعديل محدد على الأرقام أو أسماء الرسوم أو الوحدات اذكره مع الجزء الثاني.
+
+ازى ارسل الكود كامل
+
+أهلاً بك. لإرسال الكود كامل دون أن يُقتطع أو يتكرر، اتبع هذه الطريقة البسيطة:
+
+الطريقة الأسرع: تقسيم الكود إلى جزأين متتاليين
+افتح ملف index.html على GitHub (أو في محرر النصوص/المتصفح).   
+image_b3c7e5.png
++ 1
+
+في الرسالة الأولى: انسخ من بداية الملف (<!DOCTYPE html>) حتى منتصف الملف تقريبًا (مثلاً عند نهاية قسم الهيكل التنظيمي أو بداية قسم الحملات/السكربتات).
+
+في الرسالة الثانية: انسخ من النقطة التي توقفت عندها بالضبط (بدون تكرار ما أرسلته في الرسالة الأولى) حتى نهاية الملف (</html>).
+
+نصائح مهمة لتجنب الاقتطاع أو التكرار
+لا تضغط إرسال قبل التأكد من بداية ونهاية الجزء المنسوخ: راقب آخر سطر نسخته في الرسالة الأولى، وابدأ الرسالة الثانية من السطر الذي يليه مباشرة.
+
+إذا كان الكود ضخمًا جدًا: قسّمه إلى 3 أجزاء (الجزء 1: من البداية حتى نهاية <section id="monthly-analytics"> أو الهيكل التنظيمي، الجزء 2: منتصف الصفحة، الجزء 3: بقية الصفحة والسكربتات حتى </html>).
+
+ماذا بعد وصول الأجزاء؟
+سأقوم بدمج كل الأجزاء وإضافة:
+
+مكتبة chartjs-plugin-datalabels لإظهار الأرقام والوحدات بوضوح.
+
+نظام التحكم الكامل في الرسوم البيانية (تغيير نوع الرسم bar / line / doughnut / pie، الألوان والتدرجات، الفواصل والوحدات، وإظهار أو إخفاء القيم فوق العناصر) مع الحفاظ على كامل لوحة HSE KPI ولوحة التحكم.   
+image_b3c7e5.png
+
+أرسل الجزء الأول الآن لنبدأ.
+
+Your HTML file is ready
+
+رمز HTML
+HSE_KPI_Dashboard_Chart_Studio
+ HTML 
+تم دمج التعديلات الاحترافية بالكامل داخل نسختك الكاملة من لوحة مؤشرات الأداء والسلامة (HSE KPI) لمشروع محطة قطار مكة المكرمة (SBG)، وأصبح الملف جاهزًا للتحميل والرفع على GitHub.   
+image_b3c7e5.png
++ 3
+
+أبرز ما تم إضافته وتطويره في الملف:
+إضافة مكتبة chartjs-plugin-datalabels: تم ربطها في <head> مع مكتبة Chart.js لإظهار الأرقام والقيم المنسقة فوق الأعمدة والنقاط والشرائح، مع إمكانية تفعيلها أو إخفاؤها لكل رسم.
+
+استوديو تحكم شامل لجميع الرسوم البيانية (Chart Studio داخل لوحة التحكم / Admin):
+
+التحكم في شكل ونوع الرسم: التبديل الفوري بين Bar (أعمدة)، Line (خط انسيابي)، Doughnut (حلقي)، Pie (دائري)، Radar (رادار)، وPolar Area، مع شريط تحكم لاستدارة الحواف أو انسيابية الخط.
+
+التحكم في الألوان والتدرجات: اختيار اللون الأساسي والثانوي عبر منتقي الألوان (color picker) وتفعيل أو تعطيل التدرج اللوني (Gradient) وإظهار أو إخفاء وسيلة الإيضاح (Legend).
+
+التحكم في الأرقام والوحدات: اختيار نمط الفواصل (en-US، ar-SA، أو بدون فواصل آلاف)، وتحديد عدد المنازل العشرية (0 إلى 3)، وإضافة بادئة (Prefix) ولاحقة/وحدة (Suffix) مثل % أو ساعة أو SAR تُطبّق على المحاور والتلميحات (Tooltip) والأرقام الظاهرة فوق العناصر.
+
+حفظ تلقائي واستعادة افتراضية: تُحفظ تخصيصات كل رسم في المتصفح (localStorage) تلقائيًا مع زر استعادة الإعدادات الافتراضية في أي وقت.
+
+خطوات رفع الملف المحدّث إلى GitHub (index.html):
+حمّل الملف الجاهز المرفق ثم أعد تسميته إلى index.html (إذا كان باسم مختلف).
+
+ادخل إلى مستودع hse-management-system على GitHub، وافتح ملف index.html.   
+image_b3c89e.png
++ 2
+
+اضغط على أيقونة القلم (Edit this file) في أعلى يمين الكود، ثم استبدل محتوى الملف بالكامل بمحتوى الملف المحدّث.
+
+اضغط Commit changes... ثم Commit changes، وانتظر دقيقة أو دقيقتين ثم أعد تحميل رابط GitHub Pages ([https://m7moher-ctrl.github.io/hse-management-system/](https://m7moher-ctrl.github.io/hse-management-system/)).   
+image_b3b4c6.png
++ 1
+
+بعد رفع الملف وفتح الصفحة، يمكنك الضغط على زر ⚙ لوحة التحكم / Admin في الشريط العلوي للدخول واستخدام استوديو التحكم بالرسوم البيانية وتخصيص كل رسم حسب رغبتك.
+
+
+بلغت سقف الاستخدام. سيتجدّد سقف الاستخدام في ‎18 ديسمبر
+بلغت سقف الاستخدام · سيتجدّد سقف الاستخدام في ‎18 ديسمبر
+عرض بيانات الاستخدام
+ترقية
+
+
+
+
+
+‫Gemini هو نموذج ذكاء اصطناعي وقد يعرض معلومات خاطئة.
+
+جارٍ تحليل البيانات
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
@@ -15,6 +2801,7 @@
 
   <!-- Chart.js -->
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels@2.2.0/dist/chartjs-plugin-datalabels.min.js"></script>
 
   <script>
     tailwind.config = {
@@ -143,6 +2930,14 @@
     .detail-hint{font-size:10px;color:#0d7a5f;font-weight:800;margin-top:8px}
     #detailModal{z-index:1000}
     @media print{#detailModal{display:none!important}.detail-hint{display:none!important}}
+
+    /* Pro Chart Studio Control Panel Styling */
+    .chart-studio-box {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 1rem;
+      padding: 1rem;
+    }
   </style>
 </head>
 <body class="min-h-screen flex flex-col selection:bg-emerald-100 selection:text-emerald-900">
@@ -812,7 +3607,105 @@
   </main>
 
 
-  <div id="adminModal" class="hidden fixed inset-0 z-[1100] bg-slate-950/70 p-3 sm:p-6 flex items-center justify-center no-print" role="dialog" aria-modal="true"><div class="bg-white rounded-2xl shadow-2xl w-full max-w-5xl max-h-[94vh] overflow-y-auto" dir="rtl"><div class="bg-[#0f2942] text-white p-5 flex justify-between items-center"><div><div class="text-xs text-slate-300">HSE ADMINISTRATION</div><h2 class="font-extrabold text-xl">لوحة تحكم إدارة بيانات السلامة</h2></div><button id="adminClose" class="px-3 py-2 rounded-lg bg-white/10">إغلاق ✕</button></div><div class="p-5 space-y-5"><section id="adminLogin" class="max-w-md mx-auto space-y-3"><h3 class="font-extrabold">تسجيل دخول المدير</h3><p class="text-xs text-slate-500">كلمة المرور الافتراضية لأول تشغيل: <b>HSE@12345</b> — غيّرها بعد الدخول.</p><input id="adminPassword" type="password" class="w-full border rounded-lg p-3" placeholder="كلمة مرور المدير"><button id="adminLoginBtn" class="w-full bg-[#0d7a5f] text-white rounded-lg p-3 font-bold">دخول</button><p id="loginError" class="text-sm text-red-600"></p></section><section id="adminPanel" class="hidden space-y-5"><div class="flex flex-wrap gap-2 items-end"><label class="text-sm font-bold">السنة <select id="adminYear" class="border rounded-lg p-2 mr-2"><option>2026</option><option>2025</option><option>2027</option></select></label><label class="text-sm font-bold">الشهر <select id="adminMonth" class="border rounded-lg p-2 mr-2"></select></label><button id="loadMonth" class="bg-slate-700 text-white rounded-lg px-4 py-2 text-sm">تحميل بيانات الشهر</button></div><div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3" id="metricInputs"></div><div class="flex flex-wrap gap-2"><button id="saveMonth" class="bg-emerald-700 text-white rounded-lg px-5 py-3 font-extrabold">حفظ وتحديث الرسوم</button><button id="exportData" class="bg-blue-700 text-white rounded-lg px-4 py-3 font-bold">نسخة احتياطية JSON</button><label class="bg-slate-700 text-white rounded-lg px-4 py-3 font-bold cursor-pointer">استيراد نسخة<input id="importData" type="file" accept="application/json" class="hidden"></label><button id="changePass" class="bg-amber-600 text-white rounded-lg px-4 py-3 font-bold">تغيير كلمة المرور</button></div><p id="adminStatus" class="text-sm text-emerald-700 font-bold"></p><div class="rounded-xl bg-amber-50 border border-amber-200 p-4 text-xs leading-6 text-amber-900"><b>مهم بخصوص التشغيل المحلي والإنترنت:</b> تُحفظ البيانات حالياً داخل قاعدة بيانات المتصفح على هذا الجهاز، وتعمل دون إنترنت. للوصول المتزامن من أجهزة مختلفة عبر الإنترنت نحتاج نشر النظام وربطه بخادم وقاعدة بيانات سحابية آمنة؛ النسخ الاحتياطي والاستيراد متاحان الآن لنقل البيانات يدوياً.</div></section></div></div></div>
+  <div id="adminModal" class="hidden fixed inset-0 z-[1100] bg-slate-950/70 p-3 sm:p-6 flex items-center justify-center no-print" role="dialog" aria-modal="true"><div class="bg-white rounded-2xl shadow-2xl w-full max-w-5xl max-h-[94vh] overflow-y-auto" dir="rtl"><div class="bg-[#0f2942] text-white p-5 flex justify-between items-center"><div><div class="text-xs text-slate-300">HSE ADMINISTRATION</div><h2 class="font-extrabold text-xl">لوحة تحكم إدارة بيانات السلامة</h2></div><button id="adminClose" class="px-3 py-2 rounded-lg bg-white/10">إغلاق ✕</button></div><div class="p-5 space-y-5"><section id="adminLogin" class="max-w-md mx-auto space-y-3"><h3 class="font-extrabold">تسجيل دخول المدير</h3><p class="text-xs text-slate-500">كلمة المرور الافتراضية لأول تشغيل: <b>HSE@12345</b> — غيّرها بعد الدخول.</p><input id="adminPassword" type="password" class="w-full border rounded-lg p-3" placeholder="كلمة مرور المدير"><button id="adminLoginBtn" class="w-full bg-[#0d7a5f] text-white rounded-lg p-3 font-bold">دخول</button><p id="loginError" class="text-sm text-red-600"></p></section><section id="adminPanel" class="hidden space-y-5"><div class="flex flex-wrap gap-2 items-end"><label class="text-sm font-bold">السنة <select id="adminYear" class="border rounded-lg p-2 mr-2"><option>2026</option><option>2025</option><option>2027</option></select></label><label class="text-sm font-bold">الشهر <select id="adminMonth" class="border rounded-lg p-2 mr-2"></select></label><button id="loadMonth" class="bg-slate-700 text-white rounded-lg px-4 py-2 text-sm">تحميل بيانات الشهر</button></div><div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3" id="metricInputs"></div><div class="flex flex-wrap gap-2"><button id="saveMonth" class="bg-emerald-700 text-white rounded-lg px-5 py-3 font-extrabold">حفظ وتحديث الرسوم</button><button id="exportData" class="bg-blue-700 text-white rounded-lg px-4 py-3 font-bold">نسخة احتياطية JSON</button><label class="bg-slate-700 text-white rounded-lg px-4 py-3 font-bold cursor-pointer">استيراد نسخة<input id="importData" type="file" accept="application/json" class="hidden"></label><button id="changePass" class="bg-amber-600 text-white rounded-lg px-4 py-3 font-bold">تغيير كلمة المرور</button></div>
+<div class="chart-studio-box space-y-4 border-r-4 border-r-[#0f2942]">
+  <div class="flex flex-wrap items-center justify-between gap-2">
+    <div>
+      <h3 class="font-extrabold text-base text-[#0f2942]">استوديو التحكم الاحترافي بجميع الرسوم البيانية (Chart Studio)</h3>
+      <p class="text-xs text-slate-500">تحكم فوري في نوع الرسم، الألوان والتدرجات، تنسيق الأرقام والوحدات، وإظهار القيم فوق الأعمدة/النقاط — يُحفظ تلقائياً في المتصفح</p>
+    </div>
+    <button type="button" id="studioResetAll" class="px-3 py-1.5 rounded-lg bg-slate-200 hover:bg-slate-300 text-slate-800 text-xs font-extrabold">استعادة الإعدادات الافتراضية</button>
+  </div>
+
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+    <label class="block text-xs font-extrabold text-slate-700">
+      <span>اختيار الرسم البياني</span>
+      <select id="studioTargetChart" class="mt-1 w-full border rounded-lg p-2 bg-white text-sm font-bold"></select>
+    </label>
+
+    <label class="block text-xs font-extrabold text-slate-700">
+      <span>نوع الرسم البياني</span>
+      <select id="studioChartType" class="mt-1 w-full border rounded-lg p-2 bg-white text-sm font-bold">
+        <option value="bar">أعمدة بيانية (Bar)</option>
+        <option value="line">خط بياني انسيابي (Line)</option>
+        <option value="doughnut">حلقي / دونات (Doughnut)</option>
+        <option value="pie">دائري (Pie)</option>
+        <option value="radar">رادار متعدد المحاور (Radar)</option>
+        <option value="polarArea">مساحي قطبي (Polar Area)</option>
+      </select>
+    </label>
+
+    <label class="block text-xs font-extrabold text-slate-700">
+      <span>اللون الأساسي / بداية التدرج</span>
+      <input type="color" id="studioPrimaryColor" value="#0f2942" class="mt-1 w-full h-10 border rounded-lg p-1 bg-white cursor-pointer" />
+    </label>
+
+    <label class="block text-xs font-extrabold text-slate-700">
+      <span>اللون الثانوي / نهاية التدرج</span>
+      <input type="color" id="studioSecondaryColor" value="#0d7a5f" class="mt-1 w-full h-10 border rounded-lg p-1 bg-white cursor-pointer" />
+    </label>
+  </div>
+
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+    <label class="block text-xs font-extrabold text-slate-700">
+      <span>تنسيق الأرقام والفواصل</span>
+      <select id="studioLocale" class="mt-1 w-full border rounded-lg p-2 bg-white text-sm font-bold">
+        <option value="en-US">فواصل إنجليزية (1,234)</option>
+        <option value="ar-SA">أرقام عربية محلية</option>
+        <option value="plain">بدون فواصل آلاف (1234)</option>
+      </select>
+    </label>
+
+    <label class="block text-xs font-extrabold text-slate-700">
+      <span>المنازل العشرية</span>
+      <select id="studioDecimals" class="mt-1 w-full border rounded-lg p-2 bg-white text-sm font-bold">
+        <option value="0">0 (أرقام صحيحة)</option>
+        <option value="1">1 منزلة عشرية</option>
+        <option value="2">2 منزلة عشرية</option>
+        <option value="3">3 منازل عشرية</option>
+      </select>
+    </label>
+
+    <label class="block text-xs font-extrabold text-slate-700">
+      <span>بادئة قبل الرقم (Prefix)</span>
+      <input type="text" id="studioPrefix" placeholder="مثال: SAR " class="mt-1 w-full border rounded-lg p-2 bg-white text-sm" />
+    </label>
+
+    <label class="block text-xs font-extrabold text-slate-700">
+      <span>لاحقة / وحدة بعد الرقم (Suffix)</span>
+      <input type="text" id="studioSuffix" placeholder="مثال: % أو ساعة" class="mt-1 w-full border rounded-lg p-2 bg-white text-sm" />
+    </label>
+  </div>
+
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 items-center pt-1">
+    <label class="block text-xs font-extrabold text-slate-700">
+      <span>استدارة الحواف / انسيابية الخط (<span id="studioShapeVal">8</span>)</span>
+      <input type="range" id="studioShape" min="0" max="16" step="1" value="8" class="mt-2 w-full accent-[#0d7a5f]" />
+    </label>
+
+    <label class="flex items-center gap-2 text-xs font-extrabold text-slate-800 bg-white border rounded-lg p-2.5 cursor-pointer">
+      <input type="checkbox" id="studioShowLabels" checked class="w-4 h-4 accent-[#0d7a5f]" />
+      <span>إظهار الأرقام فوق العناصر</span>
+    </label>
+
+    <label class="flex items-center gap-2 text-xs font-extrabold text-slate-800 bg-white border rounded-lg p-2.5 cursor-pointer">
+      <input type="checkbox" id="studioUseGradient" checked class="w-4 h-4 accent-[#0d7a5f]" />
+      <span>تفعيل التدرج اللوني (Gradient)</span>
+    </label>
+
+    <label class="flex items-center gap-2 text-xs font-extrabold text-slate-800 bg-white border rounded-lg p-2.5 cursor-pointer">
+      <input type="checkbox" id="studioShowLegend" checked class="w-4 h-4 accent-[#0d7a5f]" />
+      <span>إظهار وسيلة الإيضاح (Legend)</span>
+    </label>
+  </div>
+
+  <div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-slate-200">
+    <span id="studioStatus" class="text-xs font-bold text-emerald-700">جاهز لتخصيص جميع الرسوم البيانية في اللوحة.</span>
+    <button type="button" id="studioApplyCurrent" class="px-5 py-2.5 rounded-lg bg-[#0f2942] hover:bg-[#163859] text-white text-xs font-extrabold">تطبيق وحفظ على الرسم المحدد</button>
+  </div>
+</div>
+
+<p id="adminStatus" class="text-sm text-emerald-700 font-bold"></p><div class="rounded-xl bg-amber-50 border border-amber-200 p-4 text-xs leading-6 text-amber-900"><b>مهم بخصوص التشغيل المحلي والإنترنت:</b> تُحفظ البيانات حالياً داخل قاعدة بيانات المتصفح على هذا الجهاز، وتعمل دون إنترنت. للوصول المتزامن من أجهزة مختلفة عبر الإنترنت نحتاج نشر النظام وربطه بخادم وقاعدة بيانات سحابية آمنة؛ النسخ الاحتياطي والاستيراد متاحان الآن لنقل البيانات يدوياً.</div></section></div></div></div>
   <!-- Universal statistic details modal -->
   <div id="detailModal" class="hidden fixed inset-0 bg-slate-950/60 p-3 sm:p-6 flex items-center justify-center no-print" role="dialog" aria-modal="true" aria-labelledby="detailModalTitle">
     <div class="bg-white rounded-2xl shadow-2xl w-full max-w-3xl max-h-[92vh] overflow-y-auto">
@@ -1162,8 +4055,327 @@
       document.getElementById('importData').addEventListener('change',async e=>{const f=e.target.files[0];if(!f)return;try{const obj=JSON.parse(await f.text());if(!obj.records||typeof obj.records!=='object')throw Error('bad');Object.assign(savedDB,obj.records);localStorage.setItem('hse_monthly_db_v1',JSON.stringify(savedDB));location.reload();}catch(err){document.getElementById('adminStatus').textContent='تعذر استيراد الملف: تأكد من صحة النسخة الاحتياطية.';}});
       document.getElementById('changePass').addEventListener('click',()=>{const p=prompt('أدخل كلمة المرور الجديدة (8 أحرف على الأقل):');if(p&&p.length>=8){adminPasswordHash=p;localStorage.setItem('hse_admin_password',p);alert('تم تغيير كلمة المرور على هذا المتصفح.');}else if(p)alert('كلمة المرور قصيرة.');});
       document.getElementById('langToggle').addEventListener('click',()=>{const en=document.documentElement.lang!=='en';document.documentElement.lang=en?'en':'ar';document.documentElement.dir=en?'ltr':'rtl';document.getElementById('langToggle').textContent=en?'English / العربية':'العربية / English';document.querySelectorAll('[data-en]').forEach(el=>{if(!el.dataset.ar)el.dataset.ar=el.textContent;el.textContent=en?el.dataset.en:el.dataset.ar;});});
+
+      // =========================================================================
+      // PRO CHART CONTROLLER (Types, Gradients, Number Formatting & DataLabels)
+      // =========================================================================
+      if (typeof ChartDataLabels !== 'undefined') {
+        Chart.register(ChartDataLabels);
+      }
+
+      const STUDIO_STORAGE_KEY = 'hse_pro_chart_studio_v1';
+      const savedStudioConfigs = JSON.parse(localStorage.getItem(STUDIO_STORAGE_KEY) || '{}');
+
+      function hexToRgba(hex, alpha) {
+        const clean = (hex || '#0f2942').replace('#', '');
+        const full = clean.length === 3
+          ? clean.split('').map((c) => c + c).join('')
+          : clean.padEnd(6, '0').slice(0, 6);
+        const r = parseInt(full.slice(0, 2), 16);
+        const g = parseInt(full.slice(2, 4), 16);
+        const b = parseInt(full.slice(4, 6), 16);
+        return `rgba(${r}, ${g}, ${b}, ${alpha})`;
+      }
+
+      function formatProValue(val, fmt) {
+        if (val === null || val === undefined || val === '') return '';
+        const num = Number(val);
+        const cfg = Object.assign({
+          locale: 'en-US',
+          decimals: 0,
+          prefix: '',
+          suffix: ''
+        }, fmt || {});
+
+        if (Number.isNaN(num)) return String(val);
+
+        let formattedNumber;
+        if (cfg.locale === 'plain') {
+          formattedNumber = cfg.decimals > 0 ? num.toFixed(cfg.decimals) : String(Math.round(num));
+        } else {
+          formattedNumber = num.toLocaleString(cfg.locale, {
+            minimumFractionDigits: cfg.decimals,
+            maximumFractionDigits: cfg.decimals
+          });
+        }
+        return `${cfg.prefix}${formattedNumber}${cfg.suffix}`;
+      }
+
+      function buildGradientFill(ctx, startHex, endHex, useGradient) {
+        if (!useGradient) {
+          return hexToRgba(startHex, 0.85);
+        }
+        const grad = ctx.createLinearGradient(0, 0, 0, 320);
+        grad.addColorStop(0, hexToRgba(startHex, 0.88));
+        grad.addColorStop(1, hexToRgba(endHex, 0.16));
+        return grad;
+      }
+
+      const chartRegistry = [
+        { id: 'manHoursChart', chart: manHoursChart, label: 'ساعات العمل الشهرية والتراكمية', defaultType: 'bar', primary: '#0f2942', secondary: '#0d7a5f', suffix: ' ساعة', showLabels: false },
+        { id: 'completionDoughnutChart', chart: completionDoughnutChart, label: 'نسبة إنجاز المشروع (Doughnut)', defaultType: 'doughnut', primary: '#0f2942', secondary: '#0d7a5f', suffix: '%', decimals: 1, showLabels: true },
+        { id: 'manpowerShiftChart', chart: shiftChart, label: 'توزيع السلامة حسب الورديات', defaultType: 'bar', primary: '#0f2942', secondary: '#c47f17', suffix: '', showLabels: true },
+        { id: 'manpowerLocationChart', chart: locationChart, label: 'توزيع السلامة حسب المواقع', defaultType: 'doughnut', primary: '#0f2942', secondary: '#0d7a5f', suffix: '', showLabels: true }
+      ];
+
+      Object.entries(monthlyCharts).forEach(([k, ch]) => {
+        const isLineDefault = ['workforce', 'manhours', 'nearmiss', 'inspections'].includes(k);
+        chartRegistry.push({
+          id: 'chart-' + k,
+          chart: ch,
+          label: 'شهري: ' + (monthlyTitles[k] || k),
+          defaultType: isLineDefault ? 'line' : 'bar',
+          primary: '#0f2942',
+          secondary: '#0d7a5f',
+          suffix: '',
+          showLabels: false
+        });
+      });
+
+      function applyStudioToEntry(entry, customCfg) {
+        const ch = entry.chart;
+        if (!ch || !ch.canvas) return;
+
+        const cfg = Object.assign({
+          type: entry.defaultType,
+          primary: entry.primary,
+          secondary: entry.secondary,
+          locale: 'en-US',
+          decimals: entry.decimals ?? 0,
+          prefix: '',
+          suffix: entry.suffix ?? '',
+          shape: 8,
+          showLabels: entry.showLabels ?? true,
+          useGradient: true,
+          showLegend: Boolean(ch.options?.plugins?.legend?.display)
+        }, customCfg || {});
+
+        const ctx = ch.canvas.getContext('2d');
+        const isCircular = cfg.type === 'doughnut' || cfg.type === 'pie' || cfg.type === 'polarArea';
+        const isRadar = cfg.type === 'radar';
+        const isLine = cfg.type === 'line';
+
+        ch.config.type = cfg.type;
+
+        ch.data.datasets.forEach((ds, idx) => {
+          const isSecondarySeries = idx > 0 || ds.yAxisID === 'yCum';
+          const baseHex = isSecondarySeries ? cfg.secondary : cfg.primary;
+
+          if (ds.type && cfg.type !== 'bar') {
+            delete ds.type;
+          }
+
+          if (isCircular || cfg.type === 'polarArea') {
+            const count = Array.isArray(ds.data) ? ds.data.length : 3;
+            const palette = [
+              cfg.primary,
+              cfg.secondary,
+              hexToRgba(cfg.primary, 0.65),
+              hexToRgba(cfg.secondary, 0.65),
+              '#c47f17',
+              '#7c3aed'
+            ];
+            ds.backgroundColor = Array.from({ length: count }, (_, i) => palette[i % palette.length]);
+            ds.borderColor = '#ffffff';
+            ds.borderWidth = 2;
+            ds.borderRadius = 0;
+          } else if (isLine || ds.type === 'line') {
+            ds.borderColor = baseHex;
+            ds.backgroundColor = buildGradientFill(ctx, baseHex, cfg.secondary, cfg.useGradient);
+            ds.borderWidth = 3;
+            ds.tension = Math.min(0.55, cfg.shape / 25);
+            ds.fill = cfg.useGradient;
+            ds.pointRadius = 4;
+            ds.pointHoverRadius = 7;
+            ds.pointBackgroundColor = '#ffffff';
+            ds.pointBorderColor = baseHex;
+            ds.pointBorderWidth = 2;
+          } else {
+            ds.backgroundColor = buildGradientFill(ctx, baseHex, cfg.secondary, cfg.useGradient);
+            ds.borderColor = baseHex;
+            ds.borderWidth = 1.5;
+            ds.borderRadius = cfg.shape;
+            ds.borderSkipped = false;
+          }
+        });
+
+        ch.options.plugins = ch.options.plugins || {};
+        ch.options.plugins.legend = Object.assign({}, ch.options.plugins.legend, {
+          display: cfg.showLegend
+        });
+
+        ch.options.plugins.tooltip = Object.assign({}, ch.options.plugins.tooltip, {
+          callbacks: Object.assign({}, ch.options.plugins.tooltip?.callbacks, {
+            label: function (context) {
+              const raw = isCircular
+                ? context.parsed
+                : (context.parsed?.y ?? context.parsed?.r ?? context.parsed);
+              if (raw === null || raw === undefined || Number.isNaN(Number(raw))) {
+                return ' لا توجد بيانات شهرية موثقة';
+              }
+              const dsTitle = context.dataset?.label ? ` ${context.dataset.label}:` : '';
+              return `${dsTitle} ${formatProValue(raw, cfg)}`;
+            }
+          })
+        });
+
+        ch.options.plugins.datalabels = {
+          display: function (context) {
+            if (!cfg.showLabels) return false;
+            const v = context.dataset.data[context.dataIndex];
+            return v !== null && v !== undefined && v !== 0;
+          },
+          color: isCircular ? '#ffffff' : '#0f172a',
+          backgroundColor: isCircular ? 'rgba(15, 41, 66, 0.72)' : 'rgba(255, 255, 255, 0.88)',
+          borderRadius: 6,
+          padding: { top: 2, bottom: 2, left: 6, right: 6 },
+          anchor: isCircular ? 'center' : 'end',
+          align: isCircular ? 'center' : 'top',
+          offset: isCircular ? 0 : 3,
+          font: {
+            family: 'Cairo, sans-serif',
+            size: 10,
+            weight: 'bold'
+          },
+          formatter: function (value) {
+            return formatProValue(value, cfg);
+          }
+        };
+
+        if (isCircular) {
+          ch.options.scales = {};
+        } else if (isRadar) {
+          ch.options.scales = {
+            r: {
+              beginAtZero: true,
+              ticks: {
+                font: { family: 'Cairo, sans-serif', size: 10 },
+                callback: (v) => formatProValue(v, cfg)
+              }
+            }
+          };
+        } else {
+          ch.options.scales = ch.options.scales || {};
+          Object.keys(ch.options.scales).forEach((axisKey) => {
+            if (axisKey !== 'x' && ch.options.scales[axisKey]?.ticks) {
+              ch.options.scales[axisKey].ticks.callback = function (value) {
+                return formatProValue(value, cfg);
+              };
+            }
+          });
+        }
+
+        ch.update();
+      }
+
+      chartRegistry.forEach((entry) => {
+        if (savedStudioConfigs[entry.id]) {
+          applyStudioToEntry(entry, savedStudioConfigs[entry.id]);
+        } else {
+          applyStudioToEntry(entry, {});
+        }
+      });
+
+      const studioSelect = document.getElementById('studioTargetChart');
+      const studioTypeEl = document.getElementById('studioChartType');
+      const studioPrimaryEl = document.getElementById('studioPrimaryColor');
+      const studioSecondaryEl = document.getElementById('studioSecondaryColor');
+      const studioLocaleEl = document.getElementById('studioLocale');
+      const studioDecimalsEl = document.getElementById('studioDecimals');
+      const studioPrefixEl = document.getElementById('studioPrefix');
+      const studioSuffixEl = document.getElementById('studioSuffix');
+      const studioShapeEl = document.getElementById('studioShape');
+      const studioShapeValEl = document.getElementById('studioShapeVal');
+      const studioShowLabelsEl = document.getElementById('studioShowLabels');
+      const studioUseGradientEl = document.getElementById('studioUseGradient');
+      const studioShowLegendEl = document.getElementById('studioShowLegend');
+      const studioStatusEl = document.getElementById('studioStatus');
+
+      if (studioSelect) {
+        chartRegistry.forEach((entry) => {
+          const opt = document.createElement('option');
+          opt.value = entry.id;
+          opt.textContent = entry.label;
+          studioSelect.appendChild(opt);
+        });
+
+        function loadControlsForSelected() {
+          const entry = chartRegistry.find((e) => e.id === studioSelect.value) || chartRegistry[0];
+          const cfg = Object.assign({
+            type: entry.defaultType,
+            primary: entry.primary,
+            secondary: entry.secondary,
+            locale: 'en-US',
+            decimals: entry.decimals ?? 0,
+            prefix: '',
+            suffix: entry.suffix ?? '',
+            shape: 8,
+            showLabels: entry.showLabels ?? true,
+            useGradient: true,
+            showLegend: true
+          }, savedStudioConfigs[entry.id] || {});
+
+          studioTypeEl.value = cfg.type;
+          studioPrimaryEl.value = cfg.primary;
+          studioSecondaryEl.value = cfg.secondary;
+          studioLocaleEl.value = cfg.locale;
+          studioDecimalsEl.value = String(cfg.decimals);
+          studioPrefixEl.value = cfg.prefix;
+          studioSuffixEl.value = cfg.suffix;
+          studioShapeEl.value = String(cfg.shape);
+          studioShapeValEl.textContent = String(cfg.shape);
+          studioShowLabelsEl.checked = Boolean(cfg.showLabels);
+          studioUseGradientEl.checked = Boolean(cfg.useGradient);
+          studioShowLegendEl.checked = Boolean(cfg.showLegend);
+        }
+
+        function collectCurrentControls() {
+          return {
+            type: studioTypeEl.value,
+            primary: studioPrimaryEl.value,
+            secondary: studioSecondaryEl.value,
+            locale: studioLocaleEl.value,
+            decimals: Number(studioDecimalsEl.value),
+            prefix: studioPrefixEl.value,
+            suffix: studioSuffixEl.value,
+            shape: Number(studioShapeEl.value),
+            showLabels: studioShowLabelsEl.checked,
+            useGradient: studioUseGradientEl.checked,
+            showLegend: studioShowLegendEl.checked
+          };
+        }
+
+        studioShapeEl.addEventListener('input', () => {
+          studioShapeValEl.textContent = studioShapeEl.value;
+        });
+
+        studioSelect.addEventListener('change', loadControlsForSelected);
+
+        document.getElementById('studioApplyCurrent').addEventListener('click', () => {
+          const entry = chartRegistry.find((e) => e.id === studioSelect.value);
+          if (!entry) return;
+          const newCfg = collectCurrentControls();
+          savedStudioConfigs[entry.id] = newCfg;
+          localStorage.setItem(STUDIO_STORAGE_KEY, JSON.stringify(savedStudioConfigs));
+          applyStudioToEntry(entry, newCfg);
+          studioStatusEl.textContent = `تم تطبيق وحفظ إعدادات "${entry.label}" بنجاح.`;
+        });
+
+        document.getElementById('studioResetAll').addEventListener('click', () => {
+          localStorage.removeItem(STUDIO_STORAGE_KEY);
+          Object.keys(savedStudioConfigs).forEach((k) => delete savedStudioConfigs[k]);
+          chartRegistry.forEach((entry) => applyStudioToEntry(entry, {}));
+          loadControlsForSelected();
+          studioStatusEl.textContent = 'تمت استعادة جميع الرسوم البيانية إلى الإعدادات الافتراضية.';
+        });
+
+        loadControlsForSelected();
+      }
+
       loadAdminMonth();
     })();
   </script>
 </body>
 </html>
+HSE_KPI_Dashboard_Chart_Studio.html
+جارٍ عرض "HSE_KPI_Dashboard_Chart_Studio.html".
