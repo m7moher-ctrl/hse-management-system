@@ -138,7 +138,7 @@
     @media(max-width:760px){ .org-branches{grid-template-columns:1fr;gap:22px;padding-top:0}.org-branches:before,.org-branch:before,.org-top:after{display:none}.org-branch{border-top:2px solid #d8a8be;padding-top:14px}.org-node{width:min(100%,280px)} }
     @media print { .org-node{box-shadow:none;break-inside:avoid}.org-branches{gap:8px}.org-name{font-size:11px}.org-role{font-size:10px}.org-node{padding:8px 6px;min-width:0} }
 
-      .detail-click{cursor:pointer;position:relative;transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease}
+    .detail-click{cursor:pointer;position:relative;transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease}
     .detail-click:hover{transform:translateY(-2px);border-color:#0d7a5f!important;box-shadow:0 8px 22px rgba(15,41,66,.12)}
     .detail-click:focus{outline:3px solid rgba(13,122,95,.35);outline-offset:2px}
     .detail-hint{font-size:10px;color:#0d7a5f;font-weight:800;margin-top:8px}
@@ -157,7 +157,6 @@
 <body class="min-h-screen flex flex-col selection:bg-emerald-100 selection:text-emerald-900">
   <div class="sticky top-0 z-40 bg-[#0f2942] text-white shadow-lg no-print"><div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3"><div class="font-extrabold text-sm">HSE MANAGEMENT SYSTEM <span class="text-emerald-300 text-xs">| ADMIN ENABLED</span></div><div class="flex gap-2"><button id="langToggle" class="px-3 py-2 rounded-lg bg-white/10 text-xs font-bold">العربية / English</button><button id="adminOpen" class="px-4 py-2 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-xs font-extrabold">⚙ لوحة التحكم / Admin</button></div></div></div>
 
-
   <!-- Top Executive Header -->
   <header class="bg-gradient-to-l from-[#0b1f33] via-[#0f2942] to-[#163859] text-white border-b border-slate-700/60">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
@@ -174,7 +173,7 @@
             مشروع محطة قطار مكة المكرمة
           </h1>
           <p class="text-sm sm:text-base text-slate-300 max-w-3xl">
-            لوحة مؤشرات الأداء والسلامة والصحة المهنية والبيئة (HSE &amp; Project KPI) — متابعة الفترة من يناير إلى نوفمبر 2026 والمراحل المستهدفة حتى 30 أبريل 2027
+            لوحة مؤشرات الأداء والسلامة والصحة المهنية والبيئة (HSE & Project KPI) — متابعة الفترة من يناير إلى نوفمبر 2026 والمراحل المستهدفة حتى 30 أبريل 2027
           </p>
         </div>
 
@@ -588,7 +587,7 @@
 
             <div>
               <div class="flex justify-between text-xs font-bold mb-1">
-                <span class="text-slate-700">حملة سلامة الرافعات وعمليات الرفع (Cranes &amp; Lifting)</span>
+                <span class="text-slate-700">حملة سلامة الرافعات وعمليات الرفع (Cranes & Lifting)</span>
                 <span class="text-[#0f2942] tabular-nums">مكتملة • 100%</span>
               </div>
               <div class="w-full bg-slate-200 h-2 rounded-full overflow-hidden">
@@ -805,7 +804,7 @@
               <td class="py-3.5 px-4 font-bold text-slate-900">حملات السلامة التخصصية (الرافعات والأماكن المغلقة)</td>
               <td class="py-3.5 px-4 text-slate-600">مكتملة مع الفحوصات الميدانية</td>
               <td class="py-3.5 px-4 font-extrabold text-emerald-700">مكتملة ✓</td>
-              <td class="py-3.5 px-4 text-slate-600">Cranes &amp; Lifting وConfined Space Entry مع توثيق الفحوصات والتوصيات</td>
+              <td class="py-3.5 px-4 text-slate-600">Cranes & Lifting وConfined Space Entry مع توثيق الفحوصات والتوصيات</td>
             </tr>
             <tr class="hover:bg-slate-50/70">
               <td class="py-3.5 px-4 font-bold text-slate-900">تحليل الاحتياجات التدريبية (TNA) وإغلاق NCR</td>
@@ -819,7 +818,6 @@
     </section>
 
   </main>
-
 
   <div id="adminModal" class="hidden fixed inset-0 z-[1100] bg-slate-950/70 p-3 sm:p-6 flex items-center justify-center no-print" role="dialog" aria-modal="true"><div class="bg-white rounded-2xl shadow-2xl w-full max-w-5xl max-h-[94vh] overflow-y-auto" dir="rtl"><div class="bg-[#0f2942] text-white p-5 flex justify-between items-center"><div><div class="text-xs text-slate-300">HSE ADMINISTRATION</div><h2 class="font-extrabold text-xl">لوحة تحكم إدارة بيانات السلامة</h2></div><button id="adminClose" class="px-3 py-2 rounded-lg bg-white/10">إغلاق ✕</button></div><div class="p-5 space-y-5"><section id="adminLogin" class="max-w-md mx-auto space-y-3"><h3 class="font-extrabold">تسجيل دخول المدير</h3><p class="text-xs text-slate-500">كلمة المرور الافتراضية لأول تشغيل: <b>HSE@12345</b> — غيّرها بعد الدخول.</p><input id="adminPassword" type="password" class="w-full border rounded-lg p-3" placeholder="كلمة مرور المدير"><button id="adminLoginBtn" class="w-full bg-[#0d7a5f] text-white rounded-lg p-3 font-bold">دخول</button><p id="loginError" class="text-sm text-red-600"></p></section><section id="adminPanel" class="hidden space-y-5"><div class="flex flex-wrap gap-2 items-end"><label class="text-sm font-bold">السنة <select id="adminYear" class="border rounded-lg p-2 mr-2"><option>2026</option><option>2025</option><option>2027</option></select></label><label class="text-sm font-bold">الشهر <select id="adminMonth" class="border rounded-lg p-2 mr-2"></select></label><button id="loadMonth" class="bg-slate-700 text-white rounded-lg px-4 py-2 text-sm">تحميل بيانات الشهر</button></div><div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3" id="metricInputs"></div><div class="flex flex-wrap gap-2"><button id="saveMonth" class="bg-emerald-700 text-white rounded-lg px-5 py-3 font-extrabold">حفظ وتحديث الرسوم</button><button id="exportData" class="bg-blue-700 text-white rounded-lg px-4 py-3 font-bold">نسخة احتياطية JSON</button><label class="bg-slate-700 text-white rounded-lg px-4 py-3 font-bold cursor-pointer">استيراد نسخة<input id="importData" type="file" accept="application/json" class="hidden"></label><button id="changePass" class="bg-amber-600 text-white rounded-lg px-4 py-3 font-bold">تغيير كلمة المرور</button></div>
 <div class="chart-studio-box space-y-4 border-r-4 border-r-[#0f2942]">
@@ -920,6 +918,7 @@
 </div>
 
 <p id="adminStatus" class="text-sm text-emerald-700 font-bold"></p><div class="rounded-xl bg-amber-50 border border-amber-200 p-4 text-xs leading-6 text-amber-900"><b>مهم بخصوص التشغيل المحلي والإنترنت:</b> تُحفظ البيانات حالياً داخل قاعدة بيانات المتصفح على هذا الجهاز، وتعمل دون إنترنت. للوصول المتزامن من أجهزة مختلفة عبر الإنترنت نحتاج نشر النظام وربطه بخادم وقاعدة بيانات سحابية آمنة؛ النسخ الاحتياطي والاستيراد متاحان الآن لنقل البيانات يدوياً.</div></section></div></div></div>
+
   <!-- Universal statistic details modal -->
   <div id="detailModal" class="hidden fixed inset-0 bg-slate-950/60 p-3 sm:p-6 flex items-center justify-center no-print" role="dialog" aria-modal="true" aria-labelledby="detailModalTitle">
     <div class="bg-white rounded-2xl shadow-2xl w-full max-w-3xl max-h-[92vh] overflow-y-auto">
@@ -943,10 +942,7 @@
   <!-- Interactive Dashboard Controller & Chart.js Initialization -->
   <script>
     (function () {
-      // Actual monthly man-hours from HSE reports (Jan-Jul 2026)
       const monthsLabels = ['يناير', 'فبراير', 'مارس', 'أبريل', 'مايو', 'يونيو', 'يوليو'];
-
-      // Actual monthly man-hours from the HSE reports, Jan-Jul 2026.
       const monthlySafeHours = [198900, 168480, 97920, 101322, 64791, 82836, 68796];
 
       const cumulativeMillions = monthlySafeHours.reduce((acc, val, idx) => {
@@ -955,9 +951,6 @@
         return acc;
       }, []);
 
-      // Cumulative total is calculated from the actual monthly man-hours.
-
-      // Initialize Monthly Safe Man-Hours Chart
       const manHoursCtx = document.getElementById('manHoursChart').getContext('2d');
       const manHoursChart = new Chart(manHoursCtx, {
         type: 'bar',
@@ -1065,7 +1058,6 @@
         }
       });
 
-      // Initialize Project Completion Doughnut Chart
       const doughnutCtx = document.getElementById('completionDoughnutChart').getContext('2d');
       const completionDoughnutChart = new Chart(doughnutCtx, {
         type: 'doughnut',
@@ -1107,7 +1099,6 @@
         }
       });
 
-      // View Switcher Tabs Logic
       const tabs = document.querySelectorAll('.nav-tab');
       const panelCharts = document.getElementById('panel-charts');
       const panelOperations = document.getElementById('panel-operations');
@@ -1133,7 +1124,6 @@
           panelMatrix.classList.remove('hidden');
         }
 
-        // Resize charts cleanly if revealed
         setTimeout(() => {
           if (!panelCharts.classList.contains('hidden')) {
             manHoursChart.resize();
@@ -1146,7 +1136,6 @@
         tab.addEventListener('click', () => applyTab(tab.dataset.tab));
       });
 
-      // Period Selector Pills Logic
       const periodPills = document.querySelectorAll('.period-pill');
       const contextTitle = document.getElementById('contextTitle');
       const contextSubtitle = document.getElementById('contextSubtitle');
@@ -1200,9 +1189,8 @@
         pill.addEventListener('click', () => applyPeriod(pill.dataset.period));
       });
 
-      // Default active period highlight on initial load
       applyPeriod('jan_oct');
-      // Monthly charts: null means no verified monthly value was supplied.
+
       const defaultMonthlySeries = {
         workforce:[850,780,680,433,313,354,294], manhours:[198900,168480,97920,101322,64791,82836,68796],
         ptw:[null,null,null,null,null,null,null], observations:[null,null,null,null,null,null,null],
@@ -1228,7 +1216,6 @@
         canvas.addEventListener('click',(event)=>{const pts=monthlyCharts[key].getElementsAtEventForMode(event,'nearest',{intersect:true},true);if(!pts.length)return;const idx=pts[0].index,val=values[idx];openDetail(monthlyTitles[key]+' – '+monthsLabels[idx],val===null?'لا يتوفر رقم شهري موثق لهذا الشهر. الإجمالي المتاح لا يكفي لتحديد قيمة الشهر.':'القيمة الشهرية المسجلة في تقرير السلامة.',[{label:'الشهر',value:monthsLabels[idx]+' 2026'},{label:'القيمة',value:val===null?'غير متوفر':val.toLocaleString('en-US')}],{type:'bar',labels:analyticsMonthLabels,values:values,label:monthlyTitles[key]});});
       });
 
-      // Detailed interactive charts and drill-down for dashboard statistics.
       const detailModal = document.getElementById('detailModal');
       const detailTitle = document.getElementById('detailModalTitle');
       const detailDesc = document.getElementById('detailModalDesc');
@@ -1251,7 +1238,6 @@
       document.getElementById('manHoursChart').addEventListener('click',()=>openDetail('التفاصيل الشهرية لساعات العمل الآمنة','القيم الشهرية الفعلية المسجلة من يناير إلى يوليو 2026.',monthsLabels.map((m,i)=>({label:m,value:monthlySafeHours[i].toLocaleString('en-US')+' ساعة'})),{type:'bar',labels:monthsLabels,values:monthlySafeHours,label:'ساعات العمل الآمنة'}));
       document.getElementById('completionDoughnutChart').addEventListener('click',()=>openDetail('تفاصيل إنجاز المشروع','نسبة الإنجاز المسجلة والمتبقي حتى الموعد المستهدف 30 أبريل 2027.',[{label:'المنجز',value:'98.8%'},{label:'المتبقي',value:'1.2%'},{label:'الموعد المستهدف',value:'30 أبريل 2027'}],{type:'doughnut',labels:['المنجز','المتبقي'],values:[98.8,1.2],label:'نسبة الإنجاز'}));
 
-      // Admin module: local persistent monthly database, import/export, bilingual labels.
       const adminModal=document.getElementById('adminModal'),adminLogin=document.getElementById('adminLogin'),adminPanel=document.getElementById('adminPanel');
       let adminUnlocked=false; let adminPasswordHash=localStorage.getItem('hse_admin_password')||'HSE@12345';
       const monthSelect=document.getElementById('adminMonth');monthNamesAr.forEach((m,i)=>{const o=document.createElement('option');o.value=String(i+1).padStart(2,'0');o.textContent=m;monthSelect.appendChild(o);});
@@ -1270,9 +1256,6 @@
       document.getElementById('changePass').addEventListener('click',()=>{const p=prompt('أدخل كلمة المرور الجديدة (8 أحرف على الأقل):');if(p&&p.length>=8){adminPasswordHash=p;localStorage.setItem('hse_admin_password',p);alert('تم تغيير كلمة المرور على هذا المتصفح.');}else if(p)alert('كلمة المرور قصيرة.');});
       document.getElementById('langToggle').addEventListener('click',()=>{const en=document.documentElement.lang!=='en';document.documentElement.lang=en?'en':'ar';document.documentElement.dir=en?'ltr':'rtl';document.getElementById('langToggle').textContent=en?'English / العربية':'العربية / English';document.querySelectorAll('[data-en]').forEach(el=>{if(!el.dataset.ar)el.dataset.ar=el.textContent;el.textContent=en?el.dataset.en:el.dataset.ar;});});
 
-      // =========================================================================
-      // PRO CHART CONTROLLER (Types, Gradients, Number Formatting & DataLabels)
-      // =========================================================================
       if (typeof ChartDataLabels !== 'undefined') {
         Chart.register(ChartDataLabels);
       }
